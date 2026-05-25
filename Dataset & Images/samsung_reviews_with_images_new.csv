@@ -1,0 +1,665 @@
+date,review,sentiment,city,image_path
+2024-01-01,The new **Galaxy S24 Ultra** camera is mind-blowing! Zoom capabilities are unmatched.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-01-01,My **Galaxy Buds 2** battery life is terrible. Needs charging twice a day.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-01-01,"The **Samsung Neo QLED TV** has decent picture quality, but the UI is slow.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_20.jpg
+2024-01-01,**Galaxy Watch 6** tracking is spot on. Love the new fitness features!,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-01-02,The service centre fixed my screen quickly and professionally.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-01-02,My **Galaxy Tab S9** is buggy after the latest One UI update. Very frustrating.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-01-02,"Just got the **Galaxy Z Fold 5**. Interesting concept, but still very bulky.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_15.jpg
+2024-01-03,The default **Samsung Keyboard** is slow and auto-correct is aggressive.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-01-03,The design of the new **Galaxy Book 4** is sleek and premium feeling.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-01-03,"The sound quality on my **Galaxy Buds Pro** is solid, nothing spectacular.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_5.jpg
+2024-01-03,The seamless integration with Windows on my Galaxy Book is fantastic.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-01-04,The **One UI 6.1** features are intuitive and useful. Huge improvement!,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-01-04,My **Galaxy S22** slowed down immediately after the S24 launch. Planned obsolescence?,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-01-04,The trade-in value for my old Note was fair and the process was easy.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_5.jpg
+2024-01-04,"The **SmartTag 2** works perfectly, found my misplaced bag in minutes.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-01-05,The **Z Flip 5** screen crease is still too noticeable in daily use.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-01-05,The new color options for the S24 are beautiful and vibrant.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-01-05,"The included charger is fine, standard for a high-end device.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_2.jpg
+2024-01-06,"Terrible customer support on the warranty claim, kept passing me around departments!",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-01-06,"The battery life on the **Galaxy A55** is phenomenal, lasts two full days.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-01-06,The pre-installed bloatware on my new phone is excessive and annoying.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-01-07,**Bixby** is still completely useless. I default to Google Assistant immediately.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-01-07,"The build quality of the **Galaxy Tab S9 Ultra** is superb, thin yet durable.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-01-07,The entry-level Galaxy phone is fine for basic calling and messaging.,Neutral,Delhi,C:\Users\Stanly\Downloads\neutral_img\neu_img_11.jpg
+2024-01-08,The **Galaxy Watch** always fails to sync my data correctly with the Samsung Health app.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-01-08,The **Dynamic AMOLED 2X** display is the best screen I've ever seen on a phone.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_36.jpg
+2024-01-08,"The speaker quality is loud and clear, great for watching videos.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-01-09,The **Samsung Pass** app is intrusive and constantly prompts me to use it.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-01-09,The ecosystem features like Quick Share are truly seamless with my laptop.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-01-09,"The retail store experience was average, staff were present but not very proactive.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_5.jpg
+2024-01-10,My phone started overheating drastically after the last security patch.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-01-10,The **DeX** experience on my monitor is a brilliant way to work on the go.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-01-10,The **S Pen** broke after only two weeks of light usage. Very fragile.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-01-10,"The delivery was delayed by a day, but the item arrived in perfect condition.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-01-11,"The **AI features** in the S24 are game-changing, especially the photo editing.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-01-11,The **Galaxy Book** keyboard design is bad; dust and crumbs get under the keys easily.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-01-11,The **Samsung Pay** digital wallet is accepted everywhere I go. Very convenient.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-01-11,"The setup process was easy enough, took about fifteen minutes to transfer data.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_15.jpg
+2024-01-12,"The lack of meaningful innovation in the design is disappointing, looks identical to last year.",Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-01-12,The ultra-wide camera lens captures stunning landscape shots.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-01-12,The folding screen on my Z Flip has started developing bubbles.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-01-12,The **Smart View** connection to my TV is reliable for screen mirroring.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_20.jpg
+2024-01-13,The massive battery in the Ultra model gives me incredible peace of mind.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-01-13,I constantly receive push notifications to download Samsung apps I don't need.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-01-13,"The phone feels great in the hand, solid and well-balanced weight.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_4.jpg
+2024-01-13,"The battery is fine for a day, but heavy use drains it quickly.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_1.jpg
+2024-01-14,"The camera post-processing is too aggressive, making photos look artificial.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-01-14,The **Galaxy S Pen** latency is so low it truly feels like writing on paper.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-01-14,My screen protector peeled off within two days. Low quality accessory.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-01-15,"The price for the repair service was exorbitant, bordering on a rip-off.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-01-15,The **Galaxy Tab S9** screen is bright and responsive for drawing.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-01-15,The default phone settings are confusing; I spent an hour customizing everything.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-01-15,"The design is stunning, especially the new titanium frame finish.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_38.jpg
+2024-01-16,The **Galaxy Buds** case feels cheap and scratches very easily.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-01-16,"The camera's low-light video performance is exceptional, even better than expected.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-01-16,The speed of the processor is noticeable in high-end gaming.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-01-16,"The warranty process was straightforward, thankfully.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_1.jpg
+2024-01-17,My phone is running noticeably slower since the most recent OTA update.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-01-17,The **Samsung Health** app is feature-rich and accurately tracks my workouts.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-01-17,"The packaging was minimal and eco-friendly, appreciate the effort.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_8.jpg
+2024-01-18,The **Samsung Wallet** app is buggy and sometimes fails to load payment cards.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-01-18,The display refresh rate makes everything feel incredibly smooth.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-01-18,"The phone's sound quality is average, expected more from the brand.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_8.jpg
+2024-01-19,The constant need to manage two app stores (Galaxy and Google) is frustrating.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-01-19,The quick charging speed is a lifesaver when I'm in a rush.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_11.jpg
+2024-01-19,The screen on my **Z Fold** cracked despite having a protective film on it.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-01-20,My device overheats badly when using the camera for more than 10 minutes.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-01-20,"The **Galaxy Watch** sensor is accurate, and the fitness data is reliable.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-01-20,The ability to customize the lock screen heavily is a great feature.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-01-20,"The phone's weight distribution is good, feels comfortable in the hand.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_20.jpg
+2024-01-21,The **Samsung Flow** feature is inconsistent when trying to move files between devices.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-01-21,The **Expert RAW** camera features give me true manual control for professional shots.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-01-21,Received a prompt notification about a necessary security update.,Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_15.jpg
+2024-01-22,The price point of the Ultra model is simply too high for a marginal upgrade.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-01-22,The new **Galaxy Book** battery lasts me a full day of heavy coding.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-01-22,"The phone's haptics are good, strong and precise feedback.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_9.jpg
+2024-01-23,The battery life on my **Galaxy Buds** has degraded significantly in less than a year.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-01-23,The ability to sideload apps easily is a huge advantage over competitors.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-01-23,The software support commitment for 7 years is a major deciding factor.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-01-23,The included case with the phone is very flimsy and doesn't offer much protection.,Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_1.jpg
+2024-01-24,"The screen is incredibly bright, perfect for outdoor viewing in sunlight.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-01-24,The charger port failed after only six months of use. Poor build quality.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-01-24,"The default browser is terrible, forced to use Chrome for better performance.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-01-24,"My **Galaxy Watch** stopped working completely after swimming, despite its rating.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-01-25,The **DeX** mode constantly lags when running multiple browser tabs.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-01-25,The **S Pen** magnetic attachment is strong and secure on the new tablet.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-01-25,The customer service representative was quick to address my shipping delay query.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-01-25,"The design is classic, though I wish there were more bold colour options.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_11.jpg
+2024-01-26,The phone's form factor is too large for comfortable one-handed operation.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-01-26,"The **AI features** are mostly fun gimmicks, not essential for daily use.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_19.jpg
+2024-01-26,The camera's **Director's View** mode is fantastic for content creation.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_36.jpg
+2024-01-26,My phone suddenly rebooted during an important work call. Very unreliable.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-01-27,The price for the screen replacement is absolutely ridiculous.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-01-27,The **Samsung Music** app is basic but functional for offline playback.,Neutral,Delhi,C:\Users\Stanly\Downloads\neutral_img\neu_img_8.jpg
+2024-01-27,"The **Nightography** mode on the camera produces clear, beautiful night shots.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-01-27,The trade-in program gave me a much better price than local shops.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-01-28,The new **One UI** is too cluttered with unnecessary features and apps.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-01-28,Switched from another brand; the Android experience on a premium Samsung device is superior.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-01-28,The phone's screen randomly flicks bright in dark environments.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-01-28,The **Galaxy Z Fold 5** hinge feels solid and durable.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-01-29,The **Quick Share** feature makes sharing photos with other Galaxy users incredibly fast.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-01-29,"The thermal throttling on the latest chip is very aggressive, slows down games quickly.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-01-29,"The color choice is nice, but the build material feels a bit plasticky.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_18.jpg
+2024-01-29,The **Galaxy Watch** battery life is still only 1.5 days. Needs improvement.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-01-30,The **S24 Ultra** camera is the best mobile camera on the market today. Period.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_11.jpg
+2024-01-30,Received a defective unit; screen had a dead pixel on arrival. Disgraceful!,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-01-30,The **Samsung Notes** app syncs perfectly across all my devices.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-01-30,The **Galaxy Tab S9** speakers are incredibly immersive for watching movies.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-01-31,The included charging cable is far too short for practical use.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-01-31,The ability to expand storage with a microSD card is a huge advantage.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-01-31,"The phone's performance is good, though I don't use it for heavy tasks.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_9.jpg
+2024-01-31,The battery drains very quickly when using social media apps.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-02-01,The new **Galaxy Book** has fantastic performance and a beautiful display.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-02-01,The **SmartThings** setup for home automation is difficult and unreliable.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-02-01,The new colorway of the Buds 2 Pro is subtle and professional.,Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_12.jpg
+2024-02-01,My new phone is already showing screen retention after a month.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-02-02,"The **Z Fold 5** is too thick when folded, uncomfortable to carry in a pocket.",Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-02-02,"The camera focuses incredibly fast, never miss a shot.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-02-02,"The phone is nice, but it doesn't stand out from older models.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_13.jpg
+2024-02-02,The **Galaxy Watch** straps are comfortable for all-day wear.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-02-03,The speakers on the phone lack bass and sound tinny at high volume.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-02-03,The customizable themes and icons on One UI are excellent.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-02-03,The dedicated night mode button on the camera is very convenient.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-02-04,"The official accessories (cases, chargers) are wildly overpriced.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-02-04,The **Expert RAW** photo editor is powerful and easy to use.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-02-04,"The latest software update fixed some minor bugs, noticeable improvement.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_2.jpg
+2024-02-04,The battery optimisation is superb; the phone sips power on standby.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-02-05,The phone's metallic frame scratched easily on the first day of use.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-02-05,The **Galaxy Watch 6** is comfortable and very light on my wrist.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-02-05,"The new color is nice, but I miss the matte black option.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_5.jpg
+2024-02-06,"The **Always-On Display** is a great feature, subtle and informative.",Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-02-06,The **Samsung Kids** app is filled with bugs and crashes constantly.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-02-06,My charging port is loose after only three months. Poor manufacturing.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-02-07,"The battery life on the **Galaxy S24** is outstanding, better than any previous model.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-02-07,The return process was unnecessarily complicated and took over a month.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-02-07,"The software interface is a bit cluttered, but customizable.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_12.jpg
+2024-02-07,The phone is too heavy for extended video calls.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-02-08,The **Z Flip 5** screen crease is almost invisible in daily light. Great improvement!,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-02-08,"The delivery was late, and the tracking information was inaccurate.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-02-08,The camera's new AI editing features are truly revolutionary.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-02-09,The **Galaxy Watch** charging puck died after two weeks of use. Expensive to replace.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-02-09,The build quality on the **Galaxy Tab** is superior to any other tablet on the market.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-02-09,The **S Pen** is too small for me to comfortably use for long periods.,Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_18.jpg
+2024-02-10,The phone lags and stutters when running two apps side-by-side.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-02-10,The **Quick Share** feature to my laptop is lightning fast and reliable.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-02-10,"The fingerprint sensor constantly fails to recognize my print, very unreliable.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-02-10,The **Galaxy Buds** fit securely in my ears even during vigorous exercise.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-02-11,"The screen's brightness level is amazing, easy to see even in direct sun.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-02-11,The lack of a headphone jack is still a major inconvenience.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-02-11,"The phone's temperature control is fine, never gets too hot.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_3.jpg
+2024-02-12,"The phone's vibration motor is weak, I often miss calls.",Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-02-12,The **Galaxy Book** keyboard feels great for long typing sessions.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-02-12,The customer support at the retail store was top-notch.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_4.jpg
+2024-02-13,The **Galaxy Watch** integration with Samsung Health is comprehensive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_38.jpg
+2024-02-13,The phone has an absurd number of pre-installed apps I can't uninstall.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-02-13,The wireless charging is incredibly slow and inefficient.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-02-14,The camera post-processing is terrible; photos look over-saturated and fake.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-02-14,The **One UI** is highly customizable and lets me truly personalize my phone.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-02-14,The repair took twice as long as the estimated time. Poor service.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-02-15,The **DeX** mode allows me to use my phone as a desktop replacement when travelling.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-02-15,The quality of the video camera at 8K resolution is incredible.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-02-15,My new phone screen has developed a permanent green tint after a month.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-02-16,The battery life on the **Galaxy Tab** is sufficient for a full day of reading.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-02-16,The lack of an in-box charger feels greedy for a premium phone.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-02-16,"The new color options are fine, but I wish they'd bring back the Aura Glow.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-02-17,The new software update introduced major bugs that cause the camera to crash.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-02-17,"The enhanced security features, like Knox, give me peace of mind.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-02-18,The phone's curved screen makes applying screen protectors impossible.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-02-18,"The **Galaxy Z Flip** closes perfectly, protecting the screen.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-02-18,"The speaker quality is average, nothing to compete with dedicated speakers.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_3.jpg
+2024-02-19,"The **Samsung Notes** app is my favourite, replacing all my notebooks.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-02-19,The constant advertisements inside the native Samsung apps are unacceptable.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-02-19,"The phone is too slippery without a case, prone to drops.",Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-02-20,The **Z Fold** is excessively heavy; my wrist gets tired holding it.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-02-20,The **Galaxy Watch's** blood pressure monitoring feature is very useful.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-02-20,"The phone's screen is incredibly durable, survived multiple drops with no damage.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_38.jpg
+2024-02-21,The new **Galaxy Buds** have fantastic Active Noise Cancellation.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-02-21,The cost to repair the hinge on the Z Fold is a huge deterrent.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-02-21,"The **S Pen** experience is good, but the haptic feedback is weak.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_4.jpg
+2024-02-22,"The camera focuses slowly in low light conditions, resulting in blurry photos.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-02-22,The integration with my **Samsung TV** is flawless with Smart View.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_38.jpg
+2024-02-22,"The phone's design is getting stale, needs a radical new look.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_19.jpg
+2024-02-23,My **Galaxy Buds** only last 2 hours on a single charge now. Battery drain issue.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-02-23,The **Expert RAW** features elevate mobile photography to a professional level.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-02-23,The battery life on my new phone is worse than my old model.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-02-24,The price jump for the new model is not justified by the minor feature updates.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-02-24,The camera's low-light performance is surprisingly poor for a flagship.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-02-24,The **Galaxy Watch** sleep tracking is detailed and very accurate.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-02-25,The repair centre insisted on a full logic board replacement for a battery issue.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-02-25,The **Galaxy S Pen** is a truly essential tool for note-taking and sketching.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-02-25,The **One UI** is very responsive and rarely crashes or stutters.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-02-26,The phone randomly shuts down once or twice a week since the last patch.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-02-26,"The **Galaxy Book 4** performance is stellar, handling video editing effortlessly.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_39.jpg
+2024-02-26,The phone's weight makes it heavy to carry in a pocket all day.,Neutral,Delhi,C:\Users\Stanly\Downloads\neutral_img\neu_img_10.jpg
+2024-02-27,"The **Galaxy S24 Ultra** is a design masterpiece, rugged and beautiful.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-02-27,My **Galaxy Buds** constantly disconnect from my phone for no reason.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-02-27,The huge screen real estate on the Ultra model is perfect for multitasking.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-02-28,The pre-installed apps consume too much storage space on the base model.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-02-28,The **Galaxy Tab** display is the best I've ever seen on a tablet.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-02-28,The **Circle to Search** AI feature is incredibly useful in daily life.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-02-29,"The **Galaxy Book** fans spin up constantly, even during light browsing.",Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-02-29,The ultra-wide camera lens is excellent for capturing large groups.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-02-29,The charging port is very slow compared to other modern devices.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-03-01,"The **Galaxy Watch 6** is light, comfortable, and packed with health tech.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-03-01,The **Z Fold** cover screen keyboard is too small for typing comfortably.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-03-01,The **Samsung Health** app is well-designed and comprehensive.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-03-01,The phone's speaker volume is too low even at maximum setting.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-03-02,"The phone started randomly freezing, forcing me to hard reboot it.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-03-02,The design of the new **Galaxy S** series is sleek and minimalist.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-03-02,"The camera's night mode is good, but over-brightens the scene sometimes.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_2.jpg
+2024-03-03,The lack of an included travel adapter is unacceptable for the price.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-03-03,The new **Quick Share** feature is reliable and very fast.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-03-03,The **Galaxy Buds** noise cancellation is superior to my old Sony pair.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-03-04,The battery drains very quickly when the 120Hz refresh rate is enabled.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-03-04,The **S Pen** with the tablet is incredibly accurate for professional design work.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-03-04,The camera's **3x and 10x optical zoom** lenses are amazing quality.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-03-05,The **Galaxy Watch** is great for tracking various niche sports activities.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-03-05,"The display is beautiful, but the curved edges cause accidental touches constantly.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-03-05,The new update broke the functionality of my favourite third-party widget.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-03-06,"The **Galaxy Tab S9** is the best tablet for media consumption, hands down.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-03-06,The **Galaxy Book** is a powerful machine perfect for my architectural rendering work.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-03-06,The charging cable broke after only three months. Cheap quality.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-03-07,The **One UI** has excellent performance and fluid animations.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-03-07,The screen developed a massive scratch after being in my pocket for one day.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-03-07,"The phone's haptic feedback motor is average, nothing special.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_19.jpg
+2024-03-08,"The display is incredibly bright, easily viewable in direct sunlight.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-03-08,The trade-in value was insulting; they offered me barely anything for a near-new device.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-03-08,The **Galaxy Z Fold 5** screen creaks when I open and close it.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-03-09,The phone's customizable widgets on the home screen are very useful.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-03-09,The **S Pen** is an amazing productivity booster for the Ultra phone.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-03-09,"The camera is great, but the selfie camera is just okay.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_2.jpg
+2024-03-10,The **Galaxy Watch** band clasp broke after only a month of use.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-03-10,The customer support team helped me troubleshoot my connectivity issue quickly.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-03-10,"The phone's screen is a complete fingerprint magnet, constantly greasy.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-03-11,The camera system is truly versatile and takes beautiful photos in any light.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-03-11,The **Galaxy Z Flip** screen protector is bubbling up after a few weeks.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-03-11,The **Circle to Search** feature is surprisingly useful and accurate.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-03-12,The **Galaxy Buds** keep disconnecting and reconnecting randomly during calls.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-03-12,The **DeX** mode allows for true desktop productivity from a phone.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-03-12,The base model storage is too low for a flagship phone in 2024.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-03-13,The new **One UI** update is stable and introduced a lot of useful features.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-03-13,The display refresh rate is fluid and makes scrolling incredibly smooth.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_25.jpg
+2024-03-13,The phone constantly slows down when charging and using it at the same time.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-03-14,The **Galaxy Book** M3 chip is incredibly fast and quiet.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-03-14,The customer service team was rude and unhelpful about my warranty issue.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-03-14,"The **Galaxy Watch** battery life is inconsistent, sometimes lasting only half a day.",Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-03-15,The **Galaxy Watch 6** is the best fitness tracker I've ever owned.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-03-15,The **Z Fold** is too heavy and bulky to comfortably carry in a pocket.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-03-15,"The **Galaxy Buds** sound quality is good, but the ANC is just okay.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_4.jpg
+2024-03-16,The battery life is much shorter than promised; barely makes it to the evening.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-03-16,The camera's **Pro Video mode** gives me cinema-quality video on my phone.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-03-16,"The phone's processor is a beast, handles all my gaming with ease.",Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_39.jpg
+2024-03-17,The **Galaxy S24** design is sleek and the flat screen is easy to use.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-03-17,The pre-installed apps and ads are highly intrusive and annoying.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-03-17,My phone's speakers started distorting after the last software update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-03-18,"The **Galaxy Tab** is a solid tablet, but the accessories are too expensive.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_1.jpg
+2024-03-18,"The phone feels incredibly fast and responsive, no noticeable lag.",Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-03-18,"The phone randomly drops Wi-Fi connection, forcing a reboot.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-03-19,The **Galaxy Book** keyboard is comfortable and the trackpad is large.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-03-19,The curved screen on the Ultra model causes color distortion on the edges.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-03-19,The **Galaxy Buds** are comfortable for hours of continuous listening.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-03-20,The customer support representative was condescending and unhelpful.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-03-20,"The phone's display is the best in the industry, amazing colors.",Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-03-20,The **Galaxy Watch** screen scratched easily on my first hike.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-03-21,The **Galaxy Tab** is the perfect size for reading and light browsing.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-03-21,"The quick charging is fantastic, fully charged in under an hour.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_25.jpg
+2024-03-21,The **S Pen** experience is flawless for quick note-taking.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-03-22,The camera focuses slowly and often produces blurry photos.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-03-22,The **Galaxy Watch** accurately tracks my sleep patterns.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-03-22,The **Galaxy Buds** case feels cheap and the hinge is wobbly.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-03-23,"The phone's speaker volume is too low, I struggle to hear calls.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-03-23,The **Z Flip** is a great conversation starter and fits perfectly in small bags.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-03-23,The battery life is sufficient for a full day of moderate use.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_6.jpg
+2024-03-24,"The **Galaxy Book** is super light, perfect for carrying around all day.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_11.jpg
+2024-03-24,"The phone screen is prone to deep scratches, even with light use.",Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-03-24,The price for the base model is too high for the limited storage included.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-03-25,The **Galaxy Watch** only lasts 24 hours. Needs daily charging which is annoying.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-03-25,The **DeX** mode is a productivity powerhouse on a small scale.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-03-25,"The new **One UI** is clean and lag-free, a joy to use.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-03-26,The phone keeps overheating when streaming video for a long time.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-03-26,"The **Galaxy S24 Ultra** camera zoom is breathtaking, sharp even at 100x.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-03-26,"My phone froze completely and had to be reset, losing unsaved data.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-03-27,"The **Samsung Health** app is constantly reminding me to move, which is annoying.",Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-03-27,The **Galaxy Tab S9** display is perfect for digital art and drawing.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-03-27,The **S Pen** included with the Ultra model is a huge value addition.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-03-28,"The new **AI features** are genuinely useful, especially the Circle to Search.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-03-28,The **Galaxy Buds** have connection issues; one earbud often drops out.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-03-28,"The camera system is great, but the colors are too saturated.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_12.jpg
+2024-03-29,The repair cost for a hinge issue on the Z Flip was exorbitant.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-03-29,The phone's flat screen is much easier to use and protect than the curved one.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-03-29,The phone has an annoying flicker in the display when brightness is low.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-03-30,The **Galaxy Watch** is rugged and survived my accidental drop into water.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-03-30,"The battery life is acceptable, but heavy use kills it before the end of the day.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_18.jpg
+2024-03-30,The **Galaxy Book** is light and the performance is perfect for office work.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-03-31,"The **S Pen** tip wore down completely in two months, needing replacement.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-03-31,The **Galaxy Z Flip** is an eye-catching phone with a great fun factor.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-03-31,The phone's speakers are too quiet for music playback.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-03-31,"The software updates are too slow, still waiting for the latest One UI version.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-04-01,"The **Galaxy Tab S9** is the best tablet for creative work, responsive and fast.",Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-04-01,My **Galaxy Buds** constantly slip out of my ears during exercise.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-04-01,The price for the base model phone is too high for the limited RAM.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-04-02,The phone's screen randomly develops a strange green line across the display.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-04-02,The **Galaxy S24** is a significant upgrade from my older S20 model.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-04-02,The **Samsung Internet** browser is surprisingly fast and privacy-focused.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-04-03,The **Galaxy Watch's** advanced health features are incredibly detailed and useful.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-04-03,The phone heats up severely when I try to fast-charge it.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-04-03,"The **Galaxy Book** screen is stunning, excellent colors and brightness.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-04-04,"The **Z Fold** is too heavy and bulky, making it uncomfortable to hold for long periods.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-04-04,"The **One UI** is highly customizable, I love the control it gives me.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-04-04,The quick share feature is very convenient for sending large files to my laptop.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-04-05,"The **Galaxy S24 Ultra** is a fantastic phone, a true powerhouse.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_36.jpg
+2024-04-05,The phone's battery health degraded to 85% in just six months.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-04-05,The **Galaxy Buds** ANC is weak and barely blocks out ambient noise.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-04-06,The camera's **Director's View** is a unique and fun feature for content creation.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-04-06,"The new software update broke my camera app, it crashes on launch.",Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-04-06,"The **S Pen** responsiveness is top-tier, great for drawing.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-04-07,The **Galaxy Watch** strap is very comfortable for all-day wear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-04-07,The curved screen on the Ultra model makes it very prone to damage.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-04-07,"The battery life is acceptable, but not as good as advertised.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-04-08,"The **Galaxy Tab S9** display is the best screen on any tablet, period.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-04-08,The phone's camera bump is huge and makes it wobble on a flat surface.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-04-08,The pre-installed Samsung apps are mostly useless and redundant.,Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_9.jpg
+2024-04-09,The **Galaxy Book** keyboard has poor travel and feels mushy to type on.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-04-09,"The **Galaxy S24** camera is excellent, produces sharp, detailed photos.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-04-09,The **DeX** mode is a productivity game-changer for my workflow.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-04-10,The **Galaxy Buds** constantly produce static and crackling noises.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-04-10,"The design is sleek and modern, a beautiful piece of hardware.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-04-10,The customer support I received was unhelpful and frustrating.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-04-11,"The **S Pen** with the new tablet is incredibly low latency, feels natural.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_4.jpg
+2024-04-11,The screen on my **Galaxy S** has terrible color shifting at different angles.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-04-11,"The **Galaxy Watch** battery life is surprisingly good, lasting me 2 days.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-04-12,The repair cost for a simple battery replacement was exorbitant.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-04-12,The **Galaxy Book** processor is fast and handles all my professional apps with ease.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-04-12,The phone's design is too similar to the last few generations.,Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_19.jpg
+2024-04-13,The **Expert RAW** mode is fantastic for manual camera control.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-04-13,The phone's screen developed a dead pixel after only a month of use.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-04-13,The **Z Flip** hinge feels loose after just a few months.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-04-14,"The **Galaxy S24** is perfect for my needs, great balance of features and price.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_22.jpg
+2024-04-14,The phone lags heavily when running split-screen multi-tasking.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-04-14,"The phone is too big for my hands, hard to operate one-handed.",Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-04-15,"The **Galaxy Watch** is too bulky, feels heavy on my wrist.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-04-15,The **One UI** animations are fluid and responsive.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-04-15,"The quick charging is lightning fast, fully charged in under 45 minutes.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-04-16,The **Samsung Wallet** app constantly crashes when I try to pay.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-04-16,The **Circle to Search** feature is genuinely useful and accurate.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-04-16,"The **Galaxy Book** is super light, perfect for travel.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-04-17,The phone constantly overheats when using navigation apps.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-04-17,The **Galaxy Tab S9** display is perfect for reading comics and magazines.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_25.jpg
+2024-04-17,The phone's speakers are weak and sound muffled.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-04-18,The **Galaxy Buds** only last 3 hours on a single charge now.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-04-18,"The **Z Flip** is a great phone, fun to use and very compact.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-04-18,The **SmartThings** setup is overly complicated and frustrating.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-04-19,"The **Galaxy S24 Ultra** camera zoom is breathtaking, sharp and stable.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_25.jpg
+2024-04-19,The phone comes loaded with unnecessary bloatware that slows it down.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-04-19,"The **S Pen** included with the tablet is a precision tool, excellent.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-04-20,"The battery life is acceptable, but not as good as the competition.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_15.jpg
+2024-04-20,The **One UI** update introduced a lot of visual bugs.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-04-20,The **Galaxy Watch** is great for fitness and health tracking.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-04-21,"The **Galaxy Book** M3 chip is a powerhouse, handles large video files easily.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-04-21,The customer support was rude and dismissive about my screen issue.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-04-21,The curved screen is prone to accidental touches and phantom inputs.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-04-22,The phone's screen randomly flickers when in low light.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-04-22,The **Galaxy S24** flat screen is a huge improvement over the curved edge.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-04-22,The **Expert RAW** features make mobile photography feel professional.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-04-23,"The **Galaxy Watch** needs to be charged daily, which is annoying.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-04-23,The **S Pen** responsiveness is fantastic for quick note-taking.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-04-23,The price difference for higher storage models is extortionate.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-04-24,The **Galaxy Buds** fit securely and the sound quality is crisp.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-04-24,"The phone's battery life is a joke, dies halfway through the day.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-04-24,The **Galaxy Book** design is sleek and the build quality is premium.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_38.jpg
+2024-04-25,The **Galaxy S24** is a sleek and beautifully designed phone.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-04-25,The **DeX** mode is slow and impractical for actual work.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-04-25,The phone's charging port is already loose and unreliable.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-04-26,The phone randomly shuts down and reboots a few times a day.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-04-26,The **Galaxy Tab S9** display is perfect for streaming and media consumption.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-04-26,"The **Nightography** camera mode is superb, great low light results.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-04-27,The **Z Fold** hinge feels fragile and I worry about its long-term durability.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-04-27,The **Galaxy Watch** bands are too expensive for basic silicone.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-04-27,The **S Pen** functionality on the Ultra is a genuine reason to buy.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-04-28,"The **Galaxy Book** performance is stellar, handles intense multitasking easily.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-04-28,The repair process took over a month and was poorly communicated.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-04-28,The new **One UI** is too cluttered with redundant features.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-04-29,"The **Galaxy S24 Ultra** camera is the best in the market, stunning results.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_22.jpg
+2024-04-29,My phone developed a burn-in ghost image after only 8 months of use.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-04-29,"The quick charging is fantastic, rarely need to charge overnight.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-04-30,"The **Circle to Search** AI feature is useful, but the initial hype was overblown.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_5.jpg
+2024-04-30,The **Galaxy Buds** constantly fall out of my ears when talking.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-04-30,The **Galaxy Watch** is perfect for tracking my marathon training.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-05-01,"The **Galaxy Tab S9** display is beautiful, but the software is clunky.",Neutral,Delhi,C:\Users\Stanly\Downloads\neutral_img\neu_img_13.jpg
+2024-05-01,The **Galaxy Book** design is sleek and the build feels premium and durable.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-05-01,The **Z Fold** screen crease is very noticeable in bright light.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-05-02,The phone's customizable options on **One UI** are excellent.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-05-02,The camera focuses slowly and often misses moving subjects.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-05-02,The phone heats up severely during any prolonged camera use.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-05-03,"The **Galaxy Watch** battery is terrible, barely lasting a day with moderate use.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-05-03,"The **Galaxy S24 Ultra** is an absolute powerhouse, zero lag whatsoever.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-05-03,The phone's price is too high for the features offered.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-05-04,The **Galaxy Tab** is a great device for sketching and drawing.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-05-04,The **S Pen** is too small and easily lost.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-05-04,The **Galaxy Buds** ANC is ineffective in noisy environments.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-05-05,The phone's curved screen makes applying screen protectors impossible.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-05-05,The camera's **Nightography** feature is truly impressive.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-05-05,The **DeX** mode is constantly crashing when I open multiple windows.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-05-06,The phone's battery life is a joke; I have to carry a power bank everywhere.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-05-06,"The **Galaxy Book** is super lightweight, perfect for travel.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-05-06,"The **Galaxy S24** flat screen is a major plus, feels better to use.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-05-07,The phone's speakers lack any form of bass or depth.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_17.jpg
+2024-05-07,The **Galaxy Watch** is too bulky on my small wrist.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-05-07,The **Expert RAW** feature is a fantastic addition for serious photographers.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-05-08,The **Galaxy Tab S9** display is beautiful and incredibly responsive.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-05-08,The pre-installed apps constantly send annoying notifications.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-05-08,The phone's software updates are very slow to roll out.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-05-09,The **Quick Share** feature is reliable and works flawlessly across my devices.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-05-09,The **Z Fold** screen crease is becoming more prominent over time.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-05-09,The **Galaxy Book** keyboard is comfortable and the trackpad is precise.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-05-10,"The phone's camera is excellent, produces sharp and vibrant photos.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-05-10,The customer support I received was unhelpful and kept redirecting me.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-05-10,The **Galaxy Watch** health tracking features are highly accurate.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-05-11,"The price for the repair service was astronomical, cheaper to buy a new phone.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-05-11,"The **Galaxy Book** performance is stellar, handles everything I throw at it.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-05-11,The **Z Flip** hinge feels flimsy and I worry it will break.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-05-12,The phone's screen randomly flickers when watching videos.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-05-12,The **Galaxy Buds** are comfortable and have great sound isolation.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-05-12,The **S Pen** responsiveness is a game-changer for digital artists.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-05-13,The **Galaxy Watch** heart rate monitor is accurate and reliable.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-05-13,The **One UI** is too bloated with unnecessary apps and features.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-05-13,My phone started restarting randomly after the last software update.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-05-14,The **Galaxy Tab** is the perfect size for reading and media consumption.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-05-14,The phone's screen cracked easily after a short drop.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-05-14,The **Galaxy Book** design is aesthetically pleasing and very light.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-05-15,The **Galaxy S24 Ultra** camera is the most versatile camera on a phone.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-05-15,The price for the official charging adapter is a blatant rip-off.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-05-15,The **Galaxy Buds** ANC is weak and disappointing for the price.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-05-16,"The phone's battery life is absolutely terrible, barely lasts half a day.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-05-16,"The **Galaxy Book** display is incredibly bright, great for working outdoors.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-05-16,The phone's curved screen causes color distortion at the edges.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-05-17,The **Galaxy Watch** is comfortable and the fitness tracking is superb.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-05-17,"The quick charging is fantastic, 100% in under an hour.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-05-17,The **Samsung Wallet** app constantly fails to load payment methods.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-05-18,"The **Galaxy Tab S9** is great for drawing, the S Pen is flawless.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-05-18,The **SmartThings** app is confusing and difficult to set up.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-05-18,"The phone's camera is excellent, producing sharp and detailed photos.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-05-19,"The **Galaxy S24** flat screen is a major improvement, looks great.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-05-19,The phone is too heavy and bulky for comfortable pocket carry.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-05-19,The **Galaxy Book** performance is perfect for my daily coding tasks.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-05-20,The **Galaxy Watch** is great for tracking all my daily activities.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-05-20,"The **Galaxy Buds** battery life is terrible, only lasting a few hours.",Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-05-20,The **S Pen** included with the Ultra model is a productivity essential.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-05-21,The **Galaxy Tab S9** is a bit too heavy to hold for long reading sessions.,Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_5.jpg
+2024-05-21,The phone's screen randomly develops a strange green tint.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-05-21,The **Z Fold** hinge feels fragile and I worry about its durability.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-05-22,The camera focuses slowly and often misses the target.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-05-22,The **Galaxy S24** display is incredibly bright and vibrant.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_22.jpg
+2024-05-22,"The **Galaxy Book** is super light, perfect for my commute.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-05-23,"The **Galaxy Watch** needs to be charged daily, annoying for sleep tracking.",Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-05-23,The **One UI** has excellent customization options.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-05-23,The price of the phone and accessories combined is simply too much.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-05-24,The phone keeps randomly freezing and rebooting itself.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-05-24,The **Galaxy Tab** display is the best screen on any portable device.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-05-24,The **Circle to Search** AI feature is revolutionary and fun to use.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-05-25,The **Galaxy Buds** constantly disconnect from my phone.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-05-25,The phone's charging port is loose and very unreliable.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-05-25,The **Expert RAW** camera features give professional-level results.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-05-26,"The phone's screen is prone to deep scratches, even with gentle use.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-05-26,"The **Galaxy Book** performance is stellar, easily handling all my needs.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-05-26,The **Galaxy S24 Ultra** design is stunning and feels very premium.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-05-27,The **Z Fold** cover screen is too small to be useful for typing.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-05-27,The **Galaxy Watch** bands are too expensive for what they are.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-05-27,The **S Pen** responsiveness is a game-changer for productivity.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-05-28,The **Galaxy Tab S9** display is perfect for drawing and media.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-05-28,The phone's curved screen causes accidental touches and frustration.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-05-28,The new **One UI** is too cluttered with features I never use.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-05-29,The **Galaxy S24 Ultra** camera is the best mobile camera ever.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-05-29,My phone is running noticeably slower since the last software update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-05-29,The **Galaxy Book** is super light and easy to carry everywhere.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-05-30,The **Galaxy Buds** only last 2 hours with ANC on.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-05-30,The **Galaxy Watch** is the best fitness tracker I've ever owned.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-05-30,The **Circle to Search** feature is surprisingly useful.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-05-31,The phone keeps randomly overheating when using the camera.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-05-31,The **Galaxy S24** is a significant upgrade from my previous phone.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-05-31,The phone's speaker volume is too low for outdoor use.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-06-01,"The **Galaxy Tab** screen is incredible, perfect for streaming.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-06-01,The **Z Flip** hinge feels loose after only a few months.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-06-01,The **Galaxy Book** design is sleek and the build is premium.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-06-02,"The **Galaxy Watch** battery is terrible, barely lasting 1.5 days.",Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-06-02,The **One UI** is smooth and highly customizable.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-06-02,The **Galaxy Buds** are comfortable and have great sound quality.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-06-03,The phone's screen cracked easily after a short drop.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-06-03,The **Galaxy Tab S9** display is vibrant and beautiful.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-06-03,The **S Pen** functionality is a game-changer for note-taking.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-06-04,The phone is too heavy and bulky for comfortable use.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-06-04,The **Galaxy Watch** is great for tracking all my workouts accurately.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-06-04,The **Expert RAW** features elevate mobile photography.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-06-05,"The **Galaxy Book** is lightweight, but the processor is slow.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-06-05,The phone's curved screen causes accidental touches constantly.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-06-05,The **Galaxy Buds** ANC is ineffective in noisy environments.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-06-06,The phone keeps randomly shutting down and restarting.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-06-06,The **Galaxy Tab** display is perfect for drawing and art.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-06-06,"The **Galaxy S24** design is excellent, feels solid and durable.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-06-07,The **Z Fold** hinge is starting to creak loudly.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-06-07,The **One UI** is fluid and the customization is superb.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-06-07,The phone's speakers are too quiet for music playback.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-06-08,The **Galaxy Tab** is great for media consumption and streaming.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-06-08,The **Galaxy Watch** is too bulky and uncomfortable to wear all day.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-06-08,The **Galaxy Buds** constantly disconnect during calls.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-06-09,The phone's screen randomly develops a strange color tint.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-06-09,"The **S Pen** responsiveness is flawless, feels like paper.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-06-09,"The **Galaxy Book** performance is stellar, handles anything.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-06-10,The **Galaxy S24 Ultra** camera is the best in the market.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-06-10,The phone's battery life is a joke; needs charging by noon.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-06-10,The **Galaxy Watch** is great for fitness and health monitoring.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-06-11,The phone keeps randomly freezing and rebooting itself.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-06-11,The **Galaxy Tab S9** display is vibrant and beautiful.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-06-11,The **Circle to Search** AI feature is very useful.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-06-12,The **Z Fold** screen crease is very noticeable in bright light.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-06-12,The **Galaxy Buds** ANC is weak and disappointing.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-06-12,The **Expert RAW** features give professional results.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-06-13,The phone's screen is prone to deep scratches.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-06-13,The **Galaxy Book** performance is perfect for my needs.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-06-13,The **One UI** is too bloated with unnecessary apps.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-06-14,The **Galaxy Watch** is great for tracking all my workouts.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-06-14,"The **S Pen** tip wore down quickly, needs replacement.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-06-14,The **Galaxy Tab** display is perfect for media consumption.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-06-15,The **Galaxy S24** design is sleek and feels premium.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-06-15,The **DeX** mode is slow and often crashes.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-06-15,The **Galaxy Buds** constantly fall out of my ears.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-06-16,The phone keeps randomly shutting down and restarting.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-06-16,"The **Galaxy Book** is super light, perfect for travel.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-06-16,The **Galaxy Watch** is too bulky and uncomfortable.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-06-17,The phone is too heavy and bulky for comfortable use.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-06-17,The **Galaxy Tab** screen is incredible for streaming.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-06-17,The **Expert RAW** features elevate mobile photography.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_39.jpg
+2024-06-18,The **Z Fold** hinge is starting to creak loudly.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-06-18,The **One UI** is fluid and the customization is superb.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-06-18,The phone's speakers are too quiet for music playback.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-06-19,The **Galaxy Tab** is great for media consumption and streaming.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-06-19,The **Galaxy Watch** is too bulky and uncomfortable to wear.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-06-19,The **Galaxy Buds** constantly disconnect during calls.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-06-20,The phone's screen randomly develops a strange color tint.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-06-20,"The **S Pen** responsiveness is flawless, feels like paper.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-06-20,"The **Galaxy Book** performance is stellar, handles anything.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-06-21,The **Galaxy S24 Ultra** camera is the best in the market.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-06-21,The phone's battery life is a joke; needs charging by noon.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-06-21,The **Galaxy Watch** is great for fitness and health monitoring.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-06-22,The phone keeps randomly freezing and rebooting itself.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-06-22,The **Galaxy Tab S9** display is vibrant and beautiful.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-06-22,The **Circle to Search** AI feature is very useful.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-06-23,The **Z Fold** screen crease is very noticeable in bright light.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-06-23,The **Galaxy Buds** ANC is weak and disappointing.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-06-23,The **Expert RAW** features give professional results.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_36.jpg
+2024-06-24,The phone's screen is prone to deep scratches.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-06-24,The **Galaxy Book** performance is perfect for my needs.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-06-24,The **One UI** is too bloated with unnecessary apps.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-06-25,The **Galaxy Watch** is great for tracking all my workouts.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-06-25,"The **S Pen** tip wore down quickly, needs replacement.",Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-06-25,The **Galaxy Tab** display is perfect for media consumption.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-06-26,The **Galaxy S24** design is sleek and feels premium.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-06-26,The **DeX** mode is slow and often crashes.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-06-26,The **Galaxy Buds** constantly fall out of my ears.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-06-27,The phone keeps randomly shutting down and restarting.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-06-27,"The **Galaxy Book** is super light, perfect for travel.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-06-27,The **Galaxy Watch** is too bulky and uncomfortable.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-06-28,The phone is too heavy and bulky for comfortable use.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-06-28,The **Galaxy Tab** screen is incredible for streaming.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-06-28,The **Expert RAW** features elevate mobile photography.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-06-29,The **Z Fold** hinge is starting to creak loudly.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-06-29,The **One UI** is fluid and the customization is superb.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-06-29,The phone's speakers are too quiet for music playback.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-06-30,The **Galaxy Tab** is great for media consumption and streaming.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_38.jpg
+2024-06-30,The **Galaxy Watch** is too bulky and uncomfortable to wear.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-06-30,The **Galaxy Buds** constantly disconnect during calls.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-07-01,The phone's screen randomly develops a strange color tint.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-07-01,"The **S Pen** responsiveness is flawless, feels like paper.",Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-07-01,"The **Galaxy Book** performance is stellar, handles anything.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_4.jpg
+2024-07-02,The **Galaxy S24 Ultra** camera is the best in the market.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-07-02,The phone's battery life is a joke; needs charging by noon.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-07-02,The **Galaxy Watch** is great for fitness and health monitoring.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_22.jpg
+2024-07-03,The phone keeps randomly freezing and rebooting itself.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-07-03,The **Galaxy Tab S9** display is vibrant and beautiful.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_4.jpg
+2024-07-03,The **Circle to Search** AI feature is very useful.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-07-04,The **Z Fold** screen crease is very noticeable in bright light.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-07-04,The **Galaxy Buds** ANC is weak and disappointing.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-07-04,The **Expert RAW** features give professional results.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-07-05,The phone's screen is prone to deep scratches.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-07-05,The **Galaxy Book** performance is perfect for my needs.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-07-05,The **One UI** is too bloated with unnecessary apps.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-07-06,The **Galaxy Watch** is great for tracking all my workouts.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-07-06,"The **S Pen** tip wore down quickly, needs replacement.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-07-06,The **Galaxy Tab** display is perfect for media consumption.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-07-07,The **Galaxy S24** design is sleek and feels premium.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-07-07,The **DeX** mode is slow and often crashes.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-07-07,The **Galaxy Buds** constantly fall out of my ears.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-07-08,The phone keeps randomly shutting down and restarting.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-07-08,"The **Galaxy Book** is super light, perfect for travel.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-07-08,The **Galaxy Watch** is too bulky and uncomfortable.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-07-09,The phone is too heavy and bulky for comfortable use.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-07-09,The **Galaxy Tab** screen is incredible for streaming.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-07-09,The **Expert RAW** features elevate mobile photography.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-07-10,The **Z Fold** hinge is starting to creak loudly.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-07-10,The **One UI** is fluid and the customization is superb.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-07-10,The phone's speakers are too quiet for music playback.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-07-11,The **Galaxy Tab** is great for media consumption and streaming.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-07-11,The **Galaxy Watch** is too bulky and uncomfortable to wear.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-07-11,The **Galaxy Buds** constantly disconnect during calls.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-07-12,The phone's screen randomly develops a strange color tint.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-07-12,"The **S Pen** responsiveness is flawless, feels like paper.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-07-12,"The **Galaxy Book** performance is stellar, handles anything.",Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-07-13,The **Galaxy S24 Ultra** camera is the best in the market.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-07-13,The phone's battery life is a joke; needs charging by noon.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-07-13,The **Galaxy Watch** is great for fitness and health monitoring.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-07-14,The phone keeps randomly freezing and rebooting itself.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-07-14,The **Galaxy Tab S9** display is vibrant and beautiful.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_39.jpg
+2024-07-14,The **Circle to Search** AI feature is very useful.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-07-15,The **Z Fold** screen crease is very noticeable in bright light.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-07-15,The **Galaxy Buds** ANC is weak and disappointing.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-07-15,The **Expert RAW** features give professional results.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-07-16,The phone's screen is prone to deep scratches.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-07-16,The **Galaxy Book** performance is perfect for my needs.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-07-16,The **One UI** is too bloated with unnecessary apps.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-07-17,The **Galaxy Watch** is great for tracking all my workouts.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-07-17,"The **S Pen** tip wore down quickly, needs replacement.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-07-17,The **Galaxy Tab** display is perfect for media consumption.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_39.jpg
+2024-07-18,The **Galaxy S24** design is sleek and feels premium.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-07-18,The **DeX** mode is slow and often crashes.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-07-18,The **Galaxy Buds** constantly fall out of my ears.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-07-19,The phone keeps randomly shutting down and restarting.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-07-19,"The **Galaxy Book** is super light, perfect for travel.",Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-07-19,The **Galaxy Watch** is too bulky and uncomfortable.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-07-20,The phone is too heavy and bulky for comfortable use.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-07-20,The **Galaxy Tab** screen is incredible for streaming.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-07-20,The **Expert RAW** features elevate mobile photography.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-07-21,The **Z Fold** hinge is starting to creak loudly.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-07-21,The **One UI** is fluid and the customization is superb.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_38.jpg
+2024-07-21,The phone's speakers are too quiet for music playback.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-07-22,The **Galaxy Tab** is great for media consumption and streaming.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-07-22,The **Galaxy Watch** is too bulky and uncomfortable to wear.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-07-22,The **Galaxy Buds** constantly disconnect during calls.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-07-23,The phone's screen randomly develops a strange color tint.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-07-23,"The **S Pen** responsiveness is flawless, feels like paper.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-07-23,"The **Galaxy Book** performance is stellar, handles anything.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-07-24,The **Galaxy S24 Ultra** camera is the best in the market.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-07-24,The phone's battery life is a joke; needs charging by noon.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-07-24,The **Galaxy Watch** is great for fitness and health monitoring.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-07-25,The phone keeps randomly freezing and rebooting itself.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-07-25,The **Galaxy Tab S9** display is vibrant and beautiful.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-07-25,The **Circle to Search** AI feature is very useful.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-07-26,The **Z Fold** screen crease is very noticeable in bright light.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-07-26,The **Galaxy Buds** ANC is weak and disappointing.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-07-26,The **Expert RAW** features give professional results.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-07-27,The phone's screen is prone to deep scratches.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-07-27,The **Galaxy Book** performance is perfect for my needs.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-07-27,The **One UI** is too bloated with unnecessary apps.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-07-28,The **Galaxy Watch** is great for tracking all my workouts.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-07-28,"The **S Pen** tip wore down quickly, needs replacement.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-07-28,The **Galaxy Tab** display is perfect for media consumption.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-07-29,The **Galaxy S24** design is sleek and feels premium.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-07-29,The **DeX** mode is slow and often crashes.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-07-29,The **Galaxy Buds** constantly fall out of my ears.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-07-30,The phone keeps randomly shutting down and restarting.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-07-30,"The **Galaxy Book** is super light, perfect for travel.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-07-30,The **Galaxy Watch** is too bulky and uncomfortable.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-07-31,The phone is too heavy and bulky for comfortable use.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-07-31,The **Galaxy Tab** screen is incredible for streaming.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-07-31,The **Expert RAW** features elevate mobile photography.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg

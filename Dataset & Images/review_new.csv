@@ -1,0 +1,1069 @@
+date,review,sentiment,city
+2024-01-01,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-01-01,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-01,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-01,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-01,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-01-01,"Smooth transaction and great customer support.",Positive,Hyderabad
+2024-01-01,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-02,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-02,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-01-02,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-02,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-02,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-02,"Excellent product! Delivery was fast and quality is superb.",Positive,Chennai
+2024-01-03,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-03,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-03,"It's fine, nothing spectacular.",Neutral,Hyderabad
+2024-01-03,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-04,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-04,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-04,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-01-04,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-04,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-04,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-01-05,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-01-05,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-05,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-01-05,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-01-05,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-06,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-06,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-06,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-06,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-06,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-01-06,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-01-07,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-07,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-07,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-01-07,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-07,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-07,"Highly recommend, worth every penny.",Positive,Chennai
+2024-01-08,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-01-08,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-08,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-01-08,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-09,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-01-09,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-09,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-09,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-01-10,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-10,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-10,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-01-10,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-10,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-11,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-01-11,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-11,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-01-11,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-11,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-01-12,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-12,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-12,"Best purchase this year, absolutely delighted.",Positive,Hyderabad
+2024-01-12,"It's fine, nothing spectacular.",Neutral,Mumbai
+2024-01-12,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-12,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-13,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-13,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-01-13,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-13,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-13,"Excellent product! Delivery was fast and quality is superb.",Positive,Mumbai
+2024-01-14,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-14,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-14,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-14,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-01-14,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-15,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-15,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-15,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-01-15,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-15,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-01-16,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-16,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-16,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-01-16,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-01-16,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-16,"Smooth transaction and great customer support.",Positive,Mumbai
+2024-01-17,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-17,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-17,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-01-17,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-17,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-01-18,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-18,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-18,"Highly recommend, worth every penny.",Positive,Mumbai
+2024-01-18,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-01-18,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-19,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-01-19,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-19,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-19,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-19,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-01-20,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-20,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-20,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-20,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-01-20,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-21,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-01-21,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-21,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-01-21,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-21,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-01-21,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-22,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-22,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-22,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-22,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-01-22,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-23,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-23,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-23,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-01-23,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-23,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-01-24,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-24,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-01-24,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-01-24,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-24,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-25,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-25,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-25,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-01-25,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-25,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-01-26,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-26,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-26,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-01-26,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-01-26,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-26,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-01-27,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-27,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-27,"Highly recommend, worth every penny.",Positive,Mumbai
+2024-01-27,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-27,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-27,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-01-28,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-28,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-28,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-01-28,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-01-28,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-28,"Excellent product! Delivery was fast and quality is superb.",Positive,Mumbai
+2024-01-29,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-01-29,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-01-29,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-29,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-29,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-30,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-01-30,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-01-30,"Best purchase this year, absolutely delighted.",Positive,Hyderabad
+2024-01-30,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-01-30,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-01-31,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-01-31,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-01-31,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-01-31,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-01-31,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-01,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-02-01,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-02-01,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-02-01,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-01,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-02-02,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-02,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-02-02,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-02,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-02-02,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-02-03,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-03,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-03,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-02-03,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-04,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-04,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-02-04,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-02-04,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-04,"Highly recommend, worth every penny.",Positive,Mumbai
+2024-02-04,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-05,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-02-05,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-05,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-02-05,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-02-05,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-06,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-06,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-06,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-06,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-02-06,"Highly recommend, worth every penny.",Positive,Chennai
+2024-02-07,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-02-07,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-07,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-02-07,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-07,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-02-08,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-08,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-08,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-02-08,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-02-08,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-02-08,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-09,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-02-09,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-09,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-09,"Excellent product! Delivery was fast and quality is superb.",Positive,Mumbai
+2024-02-09,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-02-10,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-10,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-10,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-10,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-02-10,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-02-11,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-02-11,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-11,"Smooth transaction and great customer support.",Positive,Mumbai
+2024-02-11,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-02-11,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-12,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-12,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-02-12,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-12,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-12,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-02-13,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-02-13,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-13,"Smooth transaction and great customer support.",Positive,Mumbai
+2024-02-13,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-13,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-02-14,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-14,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-14,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-02-14,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-14,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-02-15,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-02-15,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-02-15,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-15,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-02-15,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-16,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-16,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-02-16,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-02-16,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-16,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-02-16,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-02-17,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-17,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-17,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-02-17,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-17,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-18,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-02-18,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-02-18,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-18,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-02-18,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-02-19,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-19,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-19,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-02-19,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-19,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-20,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-02-20,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-20,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-02-20,"Highly recommend, worth every penny.",Positive,Chennai
+2024-02-20,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-02-21,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-21,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-02-21,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-21,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-22,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-02-22,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-22,"Smooth transaction and great customer support.",Positive,Mumbai
+2024-02-22,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-22,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-02-23,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-23,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-02-23,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-23,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-02-23,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-02-23,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-02-24,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-24,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-02-24,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-02-24,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-24,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-02-25,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-25,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-25,"Highly recommend, worth every penny.",Positive,Mumbai
+2024-02-25,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-25,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-02-26,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-26,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-02-26,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-02-26,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-26,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-02-27,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-27,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-02-27,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-02-27,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-02-27,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-02-28,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-02-28,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-02-28,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-02-28,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-02-28,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-02-29,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-02-29,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-02-29,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-02-29,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-03-01,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-01,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-01,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-01,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-01,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-03-02,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-02,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-03-02,"Smooth transaction and great customer support.",Positive,Mumbai
+2024-03-02,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-03-02,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-02,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-03,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-03,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-03-03,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-03,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-03,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-04,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-04,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-04,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-03-04,"Smooth transaction and great customer support.",Positive,Chennai
+2024-03-04,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-05,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-03-05,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-05,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-05,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-05,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-03-06,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-06,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-06,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-03-06,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-06,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-03-07,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-03-07,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-07,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-03-07,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-07,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-07,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-03-08,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-08,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-08,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-08,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-03-08,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-09,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-09,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-03-09,"Highly recommend, worth every penny.",Positive,Hyderabad
+2024-03-09,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-09,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-09,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-03-10,"Worst experience ever, major failures in fulfillment.",Negative,Chennai
+2024-03-10,"I regret this purchase, total waste of money.",Negative,Bangalore
+2024-03-10,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-10,"Extremely disappointed, customer service was useless.",Negative,Mumbai
+2024-03-10,"Worst experience ever, major failures in fulfillment.",Negative,Hyderabad
+2024-03-10,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-10,"Late delivery and the item doesn't work as advertised.",Negative,Delhi
+2024-03-10,"Terrible quality, completely broken on arrival.",Negative,Chennai
+2024-03-10,"Extremely disappointed, customer service was useless.",Negative,Mumbai
+2024-03-11,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-11,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-11,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-11,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-03-11,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-11,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-12,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-12,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-03-12,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-12,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-03-12,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-03-12,"Best purchase this year, absolutely delighted.",Positive,Hyderabad
+2024-03-13,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-13,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-03-13,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-13,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-03-13,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-14,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-14,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-14,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-14,"Highly recommend, worth every penny.",Positive,Mumbai
+2024-03-14,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-15,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-03-15,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-15,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-03-15,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-15,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-03-16,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-16,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-16,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-03-16,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-16,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-17,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-17,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-03-17,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-03-17,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-17,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-03-18,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-18,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-03-18,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-18,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-03-18,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-19,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-19,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-19,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-19,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-03-19,"Smooth transaction and great customer support.",Positive,Chennai
+2024-03-19,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-03-20,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-20,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-20,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-03-20,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-20,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-21,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-21,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-03-21,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-03-21,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-21,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-03-22,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-22,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-22,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-22,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-22,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-23,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-23,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-03-23,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-03-23,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-03-23,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-23,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-03-24,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-24,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-24,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-24,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-24,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-25,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-25,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-03-25,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-25,"Smooth transaction and great customer support.",Positive,Mumbai
+2024-03-25,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-03-26,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-26,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-03-26,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-26,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-26,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-27,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-27,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-27,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-27,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-03-27,"Smooth transaction and great customer support.",Positive,Chennai
+2024-03-28,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-28,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-03-28,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-28,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-28,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-29,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-03-29,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-03-29,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-29,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-29,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-03-30,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-03-30,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-03-30,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-03-30,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-03-30,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-03-30,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-03-31,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-03-31,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-03-31,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-03-31,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-03-31,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-04-01,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-01,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-01,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-01,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-04-01,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-04-02,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-02,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-04-02,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-02,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-02,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-04-03,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-03,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-04-03,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-03,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-03,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-04-04,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-04,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-04-04,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-04-04,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-04,"Excellent product! Delivery was fast and quality is superb.",Positive,Mumbai
+2024-04-05,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-05,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-05,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-05,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-05,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-04-06,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-04-06,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-06,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-06,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-04-06,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-04-06,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-04-07,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-07,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-07,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-07,"Smooth transaction and great customer support.",Positive,Chennai
+2024-04-07,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-04-08,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-08,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-04-08,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-04-08,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-08,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-04-09,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-09,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-04-09,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-04-09,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-09,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-04-10,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-10,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-10,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-10,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-04-10,"Five stars! Exceeded my expectations.",Positive,Hyderabad
+2024-04-11,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-11,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-11,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-11,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-04-11,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-04-12,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-12,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-04-12,"Smooth transaction and great customer support.",Positive,Chennai
+2024-04-12,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-12,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-04-13,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-13,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-04-13,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-13,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-13,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-04-14,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-14,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-04-14,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-04-14,"Highly recommend, worth every penny.",Positive,Hyderabad
+2024-04-14,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-15,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-15,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-15,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-15,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-04-15,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-04-15,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-16,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-16,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-16,"Highly recommend, worth every penny.",Positive,Hyderabad
+2024-04-16,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-04-16,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-04-17,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-17,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-17,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-17,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-04-17,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-04-17,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-18,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-18,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-18,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-04-18,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-04-18,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-19,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-19,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-19,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-04-19,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-04-19,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-19,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-04-20,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-20,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-20,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-20,"Highly recommend, worth every penny.",Positive,Hyderabad
+2024-04-20,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-04-21,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-21,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-21,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-21,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-04-21,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-04-22,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-22,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-04-22,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-04-22,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-22,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-22,"Highly recommend, worth every penny.",Positive,Mumbai
+2024-04-23,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-23,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-04-23,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-23,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-23,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-04-24,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-24,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-24,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-24,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-04-24,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-04-25,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-25,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-04-25,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-04-25,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-04-25,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-26,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-26,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-04-26,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-26,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-26,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-04-27,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-27,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-04-27,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-27,"Highly recommend, worth every penny.",Positive,Mumbai
+2024-04-27,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-27,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-04-28,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-28,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-28,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-28,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-04-28,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-04-28,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-04-29,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-04-29,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-04-29,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-04-29,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-04-29,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-04-30,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-04-30,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-04-30,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-04-30,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-04-30,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-05-01,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-01,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-05-01,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-05-01,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-05-01,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-05-01,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-02,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-02,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-02,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-05-02,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-02,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-05-03,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-03,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-05-03,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-05-03,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-03,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-05-04,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-05-04,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-04,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-05-04,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-04,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-05-04,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-05-05,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-05-05,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-05-05,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-05,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-05-05,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-05-06,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-06,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-05-06,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-05-06,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-06,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-05-07,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-07,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-07,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-07,"Best purchase this year, absolutely delighted.",Positive,Chennai
+2024-05-07,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-05-08,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-05-08,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-05-08,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-05-08,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-08,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-05-09,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-09,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-05-09,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-09,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-09,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-05-10,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-10,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-05-10,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-10,"Smooth transaction and great customer support.",Positive,Hyderabad
+2024-05-10,"Excellent product! Delivery was fast and quality is superb.",Positive,Mumbai
+2024-05-10,"Average experience, met expectations but didn't exceed them.",Neutral,Bangalore
+2024-05-11,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-11,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-11,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-05-11,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-05-11,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-05-12,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-12,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-05-12,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-12,"Best purchase this year, absolutely delighted.",Positive,Hyderabad
+2024-05-12,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-05-13,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-13,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-05-13,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-05-13,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-13,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-05-13,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-05-14,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-14,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-05-14,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-05-14,"Smooth transaction and great customer support.",Positive,Mumbai
+2024-05-14,"Average experience, met expectations but didn't exceed them.",Neutral,Bangalore
+2024-05-15,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-15,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-15,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-15,"Highly recommend, worth every penny.",Positive,Chennai
+2024-05-15,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-05-15,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-05-16,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-16,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-05-16,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-05-16,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-16,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-05-17,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-17,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-05-17,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-05-17,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-17,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-05-18,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-18,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-05-18,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-18,"Best purchase this year, absolutely delighted.",Positive,Hyderabad
+2024-05-18,"Smooth transaction and great customer support.",Positive,Mumbai
+2024-05-18,"Average experience, met expectations but didn't exceed them.",Neutral,Bangalore
+2024-05-19,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-19,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-19,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-05-19,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-19,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-05-20,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-20,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-05-20,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-05-20,"Excellent product! Delivery was fast and quality is superb.",Positive,Mumbai
+2024-05-20,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-05-21,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-21,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-05-21,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-21,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-21,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-05-22,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-22,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-05-22,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-05-22,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-05-22,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-05-23,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-23,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-05-23,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-23,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-23,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-05-24,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-24,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-05-24,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-05-24,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-05-24,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-05-25,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-25,"I regret this purchase, total waste of money.",Negative,Chennai
+2024-05-25,"Terrible quality, completely broken on arrival.",Negative,Bangalore
+2024-05-25,"Extremely disappointed, customer service was useless.",Negative,Mumbai
+2024-05-25,"Late delivery and the item doesn't work as advertised.",Negative,Hyderabad
+2024-05-25,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-25,"Terrible quality, completely broken on arrival.",Negative,Chennai
+2024-05-25,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-05-25,"Worst experience ever, major failures in fulfillment.",Negative,Mumbai
+2024-05-26,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-26,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-26,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-05-26,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-05-26,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-26,"Smooth transaction and great customer support.",Positive,Mumbai
+2024-05-27,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-27,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-05-27,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-05-27,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-05-27,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-05-27,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-05-28,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-28,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-05-28,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-28,"Highly recommend, worth every penny.",Positive,Mumbai
+2024-05-28,"Average experience, met expectations but didn't exceed them.",Neutral,Bangalore
+2024-05-29,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-29,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-29,"Best purchase this year, absolutely delighted.",Positive,Hyderabad
+2024-05-29,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-29,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-05-30,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-05-30,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-05-30,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-05-30,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-05-30,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-05-31,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-05-31,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-05-31,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-05-31,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-05-31,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-05-31,"Best purchase this year, absolutely delighted.",Positive,Chennai
+2024-06-01,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-01,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-06-01,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-01,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-06-01,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-06-02,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-02,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-06-02,"Best purchase this year, absolutely delighted.",Positive,Hyderabad
+2024-06-02,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-06-02,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-03,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-03,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-03,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-03,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-06-03,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-06-04,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-04,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-06-04,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-04,"Best purchase this year, absolutely delighted.",Positive,Chennai
+2024-06-04,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-06-05,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-05,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-06-05,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-06-05,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-05,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-06-05,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-06-06,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-06,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-06,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-06,"Excellent product! Delivery was fast and quality is superb.",Positive,Hyderabad
+2024-06-06,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-06-07,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-07,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-06-07,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-06-07,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-07,"Smooth transaction and great customer support.",Positive,Mumbai
+2024-06-08,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-08,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-08,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-08,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-06-08,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-06-09,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-09,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-06-09,"Best purchase this year, absolutely delighted.",Positive,Chennai
+2024-06-09,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-09,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-06-10,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-10,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-06-10,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-10,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-10,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-06-11,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-11,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-06-11,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-06-11,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-11,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-06-12,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-12,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-06-12,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-06-12,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-12,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-06-12,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-13,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-13,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-06-13,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-13,"Best purchase this year, absolutely delighted.",Positive,Mumbai
+2024-06-13,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-06-14,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-14,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-06-14,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-14,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-06-14,"Highly recommend, worth every penny.",Positive,Hyderabad
+2024-06-15,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-15,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-06-15,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-15,"Five stars! Exceeded my expectations.",Positive,Mumbai
+2024-06-15,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-06-15,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-16,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-16,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-06-16,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-16,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-16,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-06-17,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-17,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-06-17,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-06-17,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-06-17,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-06-18,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-18,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-18,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-18,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-18,"Smooth transaction and great customer support.",Positive,Hyderabad
+2024-06-19,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-19,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-06-19,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-06-19,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-06-19,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-20,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-20,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-06-20,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-20,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-20,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-06-20,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-21,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-21,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-06-21,"Best purchase this year, absolutely delighted.",Positive,Hyderabad
+2024-06-21,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-21,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-06-22,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-22,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-06-22,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-22,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-06-22,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-23,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-23,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-06-23,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-23,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-06-23,"Smooth transaction and great customer support.",Positive,Hyderabad
+2024-06-24,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-24,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-06-24,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-24,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-24,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-06-25,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-25,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-06-25,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-25,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-06-25,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-06-25,"Smooth transaction and great customer support.",Positive,Mumbai
+2024-06-26,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-26,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-06-26,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-26,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-26,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-06-26,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-27,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-27,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-06-27,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-06-27,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-06-27,"Excellent product! Delivery was fast and quality is superb.",Positive,Mumbai
+2024-06-28,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-28,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-28,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-06-28,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-28,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-06-28,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-29,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-06-29,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-06-29,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-06-29,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-06-29,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-06-29,"Excellent product! Delivery was fast and quality is superb.",Positive,Mumbai
+2024-06-30,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-06-30,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-06-30,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-06-30,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-06-30,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-07-01,"Worst experience ever, major failures in fulfillment.",Negative,Chennai
+2024-07-01,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-07-01,"Extremely disappointed, customer service was useless.",Negative,Mumbai
+2024-07-01,"I regret this purchase, total waste of money.",Negative,Bangalore
+2024-07-01,"Late delivery and the item doesn't work as advertised.",Negative,Hyderabad
+2024-07-01,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-07-01,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-07-01,"I regret this purchase, total waste of money.",Negative,Mumbai
+2024-07-01,"Terrible quality, completely broken on arrival.",Negative,Bangalore
+2024-07-01,"Extremely disappointed, customer service was useless.",Negative,Hyderabad
+2024-07-02,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-07-02,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-07-02,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-07-02,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-07-02,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-07-03,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-07-03,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-07-03,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-07-03,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-07-03,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-07-03,"Highly recommend, worth every penny.",Positive,Mumbai
+2024-07-04,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-07-04,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-07-04,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-07-04,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-07-04,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-07-05,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-07-05,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-07-05,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-07-05,"Highly recommend, worth every penny.",Positive,Hyderabad
+2024-07-05,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-07-06,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-07-06,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-07-06,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-07-06,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-07-06,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-07-06,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-07-07,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-07-07,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-07-07,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-07-07,"Highly recommend, worth every penny.",Positive,Hyderabad
+2024-07-07,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-07-08,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-07-08,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-07-08,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-07-08,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-07-08,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-07-08,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-07-09,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-07-09,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-07-09,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-07-09,"Highly recommend, worth every penny.",Positive,Mumbai
+2024-07-09,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-07-10,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-07-10,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-07-10,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-07-10,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-07-10,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-07-11,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-07-11,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-07-11,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-07-11,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-07-11,"Highly recommend, worth every penny.",Positive,Hyderabad
+2024-07-11,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-07-12,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-07-12,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-07-12,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-07-12,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-07-12,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-07-12,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-07-13,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-07-13,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-07-13,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-07-13,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-07-13,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-07-14,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-07-14,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-07-14,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-07-14,"Highly recommend, worth every penny.",Positive,Mumbai
+2024-07-14,"Average experience, met expectations but didn't exceed them.",Neutral,Chennai
+2024-07-14,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-07-15,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-07-15,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-07-15,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-07-15,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-07-15,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-07-16,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-07-16,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-07-16,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-07-16,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-07-16,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-07-17,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-07-17,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore
+2024-07-17,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-07-17,"Five stars! Exceeded my expectations.",Positive,Chennai
+2024-07-17,"Smooth transaction and great customer support.",Positive,Bangalore
+2024-07-17,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-07-18,"I regret this purchase, total waste of money.",Negative,Delhi
+2024-07-18,"Best purchase this year, absolutely delighted.",Positive,Bangalore
+2024-07-18,"Highly recommend, worth every penny.",Positive,Bangalore
+2024-07-18,"Extremely disappointed, customer service was useless.",Negative,Delhi
+2024-07-18,"Average experience, met expectations but didn't exceed them.",Neutral,Mumbai
+2024-07-19,"Terrible quality, completely broken on arrival.",Negative,Delhi
+2024-07-19,"Worst experience ever, major failures in fulfillment.",Negative,Delhi
+2024-07-19,"Five stars! Exceeded my expectations.",Positive,Bangalore
+2024-07-19,"Smooth transaction and great customer support.",Positive,Chennai
+2024-07-19,"Average experience, met expectations but didn't exceed them.",Neutral,Hyderabad
+2024-07-19,"Excellent product! Delivery was fast and quality is superb.",Positive,Bangalore

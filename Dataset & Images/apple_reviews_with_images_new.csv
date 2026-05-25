@@ -1,0 +1,669 @@
+date,review,sentiment,city,image_path
+2024-01-01,The new iPhone camera is absolutely stunning! Best upgrade in years.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-01-01,My AirPods Pro keep disconnecting. Very frustrating experience for the price.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-01-01,"MacBook Air performance is solid, though the battery life is just okay.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_12.jpg
+2024-01-01,Apple Watch series 9 is a game changer for fitness tracking. Love it!,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-01-02,The service at the Apple Store was quick and helpful. Fixed my screen.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-01-02,My brand new iPad is already showing noticeable lag. Disappointed.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-01-02,"Just got the new Vision Pro. Still getting used to it, interesting tech.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_13.jpg
+2024-01-03,"iOS 17 update is buggy, my phone heats up constantly now.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-01-03,Sleek design on the Mac Studio. A powerful machine for professional work.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-01-03,"The new color of the iPad Mini is nice, nothing spectacular otherwise.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_15.jpg
+2024-01-03,Great sound quality on the HomePod Mini. Fills the room well.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-01-04,The battery life on my iPhone 15 is the best I've ever had! Two thumbs up.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_4.jpg
+2024-01-04,I find the Apple TV interface confusing compared to other streaming boxes.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-01-04,"Decent trade-in value for my old device, the transaction was smooth.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_1.jpg
+2024-01-04,"My AirTags are working perfectly, lost my keys and found them in minutes.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-01-05,MacBook Pro is too heavy for frequent travel. Wish it was lighter.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-01-05,Love the ProRes video capability on the latest iPhone. Studio quality!,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-01-05,"The new charger is fine, standard stuff, nothing to write home about.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_3.jpg
+2024-01-06,"Absolutely terrible customer support, waited on hold for an hour!",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-01-06,The new M3 chip is incredibly fast and efficient. Worth the upgrade.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-01-06,"Apple Pencil works well, but it's annoying to charge.",Neutral,Delhi,C:\Users\Stanly\Downloads\neutral_img\neu_img_13.jpg
+2024-01-07,"The Face ID sensor is not always reliable, especially in low light.",Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-01-07,Excellent build quality on the iPad Pro. Feels premium and durable.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-01-07,Just bought the entry-level iPhone SE. Does everything I need it to.,Neutral,Delhi,C:\Users\Stanly\Downloads\neutral_img\neu_img_5.jpg
+2024-01-08,My AirPods Max are too bulky and the case is impractical.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-01-08,Fantastic clarity on the new Studio Display. My eyes thank me!,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-01-08,"The display is just okay, nothing groundbreaking this year.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_18.jpg
+2024-01-09,The iCloud storage is overpriced compared to competitors.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-01-09,My old iPhone is still running strong after 4 years. Great longevity!,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-01-09,"The retail store layout is good, easy to find products.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_15.jpg
+2024-01-10,The newest iOS update caused several of my older apps to crash. Major setback.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-01-10,Loving the deeper integration between my Mac and iPhone with Continuity.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_4.jpg
+2024-01-10,The charging cable broke after only three months of light use. Cheap quality.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-01-10,"Received my order a day late, but the packaging was secure.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_3.jpg
+2024-01-11,The new Apple Pencil Pro features are a creative dream come true!,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-01-11,Why remove the headphone jack? Still inconvenient years later.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-01-11,The Watch Ultra is perfect for my outdoor adventures. Very rugged.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-01-11,"Took a while for the product to ship, but the delivery was fast.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_15.jpg
+2024-01-12,My old device slowed down immediately after the new product launch. Coincidence? I think not.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-01-12,The Spatial Audio feature on AirPods is truly immersive.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_36.jpg
+2024-01-12,"The iMac design is classic, still looks great on my desk.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_16.jpg
+2024-01-12,Customer service was rude when I tried to return an item.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-01-13,Fantastic battery life on the new MacBook Pro M3 Max. Unstoppable.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_25.jpg
+2024-01-13,The constant notifications to buy new services are irritating. Stop pushing subscriptions.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-01-13,The new widgets are useful for quick information glances.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-01-13,"Just received my repaired device, seems okay for now.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_1.jpg
+2024-01-14,"The Watch bands are too expensive, and I can't find many third-party options.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-01-14,Loving the seamless transition between devices with Handoff.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-01-14,The camera bump is massive and makes the phone wobble on a flat surface.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-01-15,Siri is still terrible at understanding complex commands. Needs major improvement.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-01-15,The new wallpaper options are visually stunning. Love customizing my screen.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-01-15,Got a notification about a security patch. Good to know they're on top of it.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_19.jpg
+2024-01-15,Excellent performance for video editing on the iPad Pro.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-01-16,My screen protector peeled off within a week. Poor quality accessory.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-01-16,iMovie is simple yet powerful enough for all my basic video editing needs.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-01-16,"The price point is high, but the quality justifies the investment.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_20.jpg
+2024-01-16,The latest software update fixed a lot of minor bugs for me.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-01-17,The default Maps app is still inferior to Google Maps in this region.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-01-17,Safari is incredibly fast and memory-efficient on the Mac.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-01-17,"The packaging of the new device was very eco-friendly, appreciate that.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_6.jpg
+2024-01-18,Had a problem with the keyboard; keys started sticking after a month.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-01-18,"The depth effect for photos is stunning, professional results every time.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-01-18,Using the universal control between my iPad and Mac is moderately useful.,Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_9.jpg
+2024-01-18,The battery life on my older Watch model is significantly worse after the update.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-01-19,The price increase on the latest model is ridiculous for minimal changes.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-01-19,The Dynamic Island is a clever and useful piece of design.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_39.jpg
+2024-01-19,"My old Apple Watch strap broke, replacement was easy to find.",Neutral,Delhi,C:\Users\Stanly\Downloads\neutral_img\neu_img_9.jpg
+2024-01-19,Love the durability of the ceramic shield. Dropped it and no cracks!,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-01-20,This update completely changed my settings without my permission. Bad user experience.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-01-20,The new A17 Bionic chip is a beast for mobile gaming. Zero lag!,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-01-20,The speakers on the new iPhone are surprisingly loud and clear.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-01-20,"Visisted the store today, staff were busy but polite.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_17.jpg
+2024-01-21,My laptop started freezing during video calls. Unreliable performance.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-01-21,"Love the new shortcuts app, automating tasks has never been easier.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-01-21,"The repair took longer than promised, but the device works well now.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_17.jpg
+2024-01-21,The color saturation on the new display is beautiful.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-01-22,The repair cost was astronomical. Feels like a rip-off.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-01-22,The new iPad Air is the perfect balance of portability and power.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-01-22,"The default keyboard is fine, though I prefer third-party options.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_3.jpg
+2024-01-22,Terrible screen glare on the outdoor screen of the new Watch.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-01-23,The lack of basic file management features is a major drawback.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-01-23,The ecosystem integration is truly what sets them apart. Everything just works.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-01-23,The new magnetic charging pad is very convenient.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-01-23,"The battery life is acceptable for a heavy user, but not amazing.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_13.jpg
+2024-01-24,Just got a new iPhone for my mom. She loves how simple it is to use.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-01-24,The storage options are restrictive and costly. Why no SD card slot?,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-01-24,My AirPods battery life seems to be degrading faster than expected.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-01-24,"Received a notification that my payment failed, which was incorrect.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-01-25,The keyboard on the MacBook feels mushy and cheap to type on.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-01-25,The emergency SOS feature on the Watch Ultra gives me real peace of mind.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-01-25,The customer service representative was patient and solved my issue.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-01-25,The design is a bit dated compared to competitors.,Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_16.jpg
+2024-01-26,The price for the official accessories is absolutely insane. Third-party it is.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-01-26,"Great security features, I feel much safer using this phone.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-01-26,The display clarity on the latest Mac is impressive.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-01-26,My device is constantly running hot after the last update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-01-27,"Apple Music is okay, but Spotify's user experience is better.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_18.jpg
+2024-01-27,My AirPods fell out of my ear and broke on the first drop. Fragile.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-01-27,The new camera zoom capabilities are phenomenal.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-01-27,"Shipping was faster than estimated, which was a nice surprise.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-01-28,The new App Store layout is confusing and hard to navigate.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-01-28,"Switched from Android, and the experience is overwhelmingly superior. Never looking back.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-01-28,The battery on my new iPhone drains quickly when using 5G.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-01-28,The new privacy features are a step in the right direction.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-01-29,"The setup process for the new device was seamless, only took minutes.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-01-29,My MacBook is constantly overheating when running basic apps. Terrible thermal design.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-01-29,The sound quality on the new MacBook speakers is just average.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_16.jpg
+2024-01-29,I wish there were more port options on the MacBook Air.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-01-30,The camera's low-light performance is simply unmatched. Amazing shots at night.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-01-30,Received a used device when I paid for a new one. Outrageous!,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-01-30,The trackpad on the MacBook is the gold standard for all laptops.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_4.jpg
+2024-01-30,The new iPad Pro has an absolutely gorgeous display.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-01-31,The Home app is difficult to configure with third-party smart devices.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-01-31,The new Watch color options are vibrant and stylish. Love the green.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-01-31,"The speaker quality is average, expected more for the price.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-01-31,"Got a software update reminder, will install later today.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_15.jpg
+2024-02-01,"The new processor is blazing fast, noticeable difference in speed.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-02-01,The price of the phone and accessories combined is simply highway robbery.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-02-01,Apple Arcade offers a decent selection of games for a monthly fee.,Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_3.jpg
+2024-02-01,My old iPad Air charger broke for no reason. Very flimsy.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-02-02,The Watch's sleep tracking is inaccurate and inconsistent.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-02-02,The battery health is still at 98% after six months of use. Impressive.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_22.jpg
+2024-02-02,"The design hasn't changed much in years, getting boring.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_20.jpg
+2024-02-02,The new camera system is truly incredible for casual photography.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-02-03,The touch sensitivity on the screen is sometimes unresponsive.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-02-03,Setting up my devices with my Apple ID was effortless.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-02-03,The USB-C port is a welcome change for charging convenience.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-02-04,The latest MacBook is too expensive for the average consumer.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-02-04,The new feature where you can edit sent messages is a lifesaver.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-02-04,"Had a small software glitch, fixed it with a restart.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_10.jpg
+2024-02-04,I am very happy with the quality of the Apple-branded case.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-02-05,My AirPods keep falling out during my morning runs. Bad fit.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-02-05,The new color options for the iPhone look really sophisticated.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-02-05,"The new desktop wallpaper options are nice, but not essential.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_7.jpg
+2024-02-06,"The watch is great for health tracking, accurate heart rate monitor.",Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-02-06,The lack of customisation options on the home screen is annoying.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-02-06,The new features are just minor updates rebranded as major ones.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-02-07,"The battery on my iPhone 14 Pro max is fantastic, easily lasts all day.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-02-07,The service centre told me the issue was my fault. Poor attitude.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-02-07,"The security updates seem to be rolling out frequently, which is good.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_18.jpg
+2024-02-07,The screen replacement cost is shockingly high.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-02-08,The display quality on the new iPad Mini is simply superb.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-02-08,"Still waiting for my delivery, it's two days past the estimated date.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-02-08,The new MagSafe accessories attach firmly and charge well.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-02-09,The Watch keeps draining my iPhone battery. Unexpectedly high usage.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-02-09,The design of the new MacBook Pro is classic and professional.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-02-09,The new desktop widgets are somewhat useful but clutter the screen.,Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_2.jpg
+2024-02-10,The fan on my Mac Studio is constantly spinning and very loud.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-02-10,The ProMotion display makes scrolling incredibly smooth.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_36.jpg
+2024-02-10,My iPhone is overheating again when using simple social media apps.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-02-10,The new camera mode for macro photography is excellent.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-02-11,The trade-in process was smooth and the credit was applied instantly.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-02-11,The official cases are too expensive and don't last long.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-02-11,The new design looks great but is very slippery to hold.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_2.jpg
+2024-02-12,"My iPhone storage is always full, even with minimal apps.",Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-02-12,The M2 chip is plenty fast for all my photo editing needs.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-02-12,The store staff were very knowledgeable and helpful with my purchase.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-02-13,The new keyboard on the MacBook feels solid and responsive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-02-13,My AirPods are always struggling to connect to my MacBook.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-02-13,The price of the base model is too high for the included features.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-02-14,The new features are mostly bloatware and slow down the device.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-02-14,The new dark mode on iOS is easy on the eyes at night.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-02-14,The repair service took two weeks longer than promised.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-02-15,The new Watch bands are much more comfortable than the old ones.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-02-15,The quality of video recording in 4K is stunningly clear.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-02-15,My old device is unusable after the latest software update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-02-16,"The battery life on the new iPad is phenomenal, lasts for days.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_11.jpg
+2024-02-16,The lack of an in-box charger is incredibly wasteful and inconvenient.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-02-16,"The new color options are nice, but I stuck with the classic silver.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_10.jpg
+2024-02-17,"The new software update is extremely buggy, lots of crashes.",Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-02-17,The new security features are top-notch and give me peace of mind.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-02-18,"The display clarity and brightness are amazing, great for outdoor use.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-02-18,Siri constantly misunderstands my voice commands.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-02-18,The quality of the free Apple services is just okay.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_17.jpg
+2024-02-19,"The new trackpad is huge and very responsive, easy to use.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_25.jpg
+2024-02-19,"The constant push for Apple Pay is annoying, I prefer my bank app.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-02-19,The trade-in value was much lower than I expected.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-02-20,"The design language is outdated, they need a fresh look.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-02-20,The new camera features for portrait mode are professional grade.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-02-20,"Received my product a day early, excellent service.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_22.jpg
+2024-02-21,The HomePod Mini is a great addition to my smart home setup.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-02-21,The cost to repair the new aluminum chassis is ridiculous.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-02-21,The new processor is not a significant jump from the previous generation.,Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-02-22,The new Watch bands are too difficult to change quickly.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-02-22,The integration with my car's CarPlay is flawless.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-02-22,The speakers on the iPhone are loud but lack bass.,Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_10.jpg
+2024-02-23,The battery life on my older Watch model is significantly worse after the update.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-02-23,The new keyboard is a massive improvement over the older butterfly mechanism.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-02-23,My new charging block heats up worryingly fast.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-02-24,The new phone is too heavy for one-handed use.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-02-24,The camera's low-light performance is surprisingly poor.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-02-24,The new Watch faces are beautiful and functional.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-02-25,The price for a screen repair is completely unreasonable.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-02-25,The new USB-C charging is much faster than the old port.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-02-25,The store staff were very helpful and answered all my questions.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-02-26,The phone keeps randomly restarting since the last update.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-02-26,The new Mac Studio is a beast for professional video editing.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-02-26,"The new features are minor, not worth the upgrade price.",Neutral,Delhi,C:\Users\Stanly\Downloads\neutral_img\neu_img_7.jpg
+2024-02-27,"The camera is excellent, the photos look very vibrant.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-02-27,The app is constantly crashing on the latest version of iOS.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-02-27,The new design looks and feels premium.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-02-28,The storage options are severely limited for the price point.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-02-28,The new screen coating resists fingerprints much better.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-02-28,The repair process was simple and efficient.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-02-29,The new iPad Pro is too expensive and lacks professional software.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-02-29,The new color is gorgeous and stands out.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-02-29,The Apple TV interface is slow and often unresponsive.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-03-01,The new Watch Ultra is rugged and perfect for my hiking trips.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-03-01,"The battery life is acceptable, but not the all-day battery promised.",Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_18.jpg
+2024-03-01,The quality of the Apple Music lossless audio is fantastic.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-03-01,My new iPhone is showing strange display artifacts occasionally.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-03-02,"The store was overly crowded, waited too long for assistance.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-03-02,The new camera sensor captures incredible detail in photos.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-03-02,The new charging speed is not significantly faster than the previous model.,Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_12.jpg
+2024-03-03,The lack of an adapter in the box is an inconvenience.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-03-03,The new A-series chip handles all my games with ease.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-03-03,The new HomePod Mini stereo pairing sounds amazing.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-03-04,"The phone screen is very prone to scratches, even with careful use.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-03-04,The new wallpaper options are visually stunning.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-03-04,"The security features are excellent, protecting my personal data.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-03-05,The new Watch is great for tracking workouts and activity.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-03-05,The new features are not worth the yearly upgrade cost.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-03-05,My AirPods Pro are having static noise issues again.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-03-06,"The iPad Pro is a fantastic drawing tool, especially with the Pencil.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-03-06,"The new M3 chip is a powerhouse, compile times are incredibly fast.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-03-06,The charging cable is too short for convenient use.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-03-07,The new privacy features in iOS are a welcome change.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-03-07,The battery health dropped too quickly in the first six months.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-03-07,The new camera features are just minor software tricks.,Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-03-08,"The display is incredibly bright, great for viewing outside.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-03-08,The cost of the official accessories is prohibitive.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-03-08,My MacBook is running noticeably slower after the latest macOS update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-03-09,"The new design looks sleek and modern, very attractive.",Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-03-09,"The trade-in program was simple and fair, very satisfied.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-03-09,Siri is still subpar compared to other voice assistants.,Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_8.jpg
+2024-03-10,"The new Watch bands are too expensive, and the material feels cheap.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-03-10,The service at the Genius Bar was outstanding and resolved my issue.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-03-10,The phone overheats significantly while using the camera.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-03-11,The screen on my new iPad cracked easily after a short drop.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-03-11,The new Watch display is much larger and easier to read.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-03-11,"The performance is very snappy, no lag in everyday use.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-03-12,The new iPhone is too heavy and bulky for comfortable use.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-03-12,The integration of new health features is a massive plus.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_38.jpg
+2024-03-12,The keyboard is mushy and not great for long typing sessions.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-03-13,The new MagSafe charger is very convenient and reliable.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-03-13,"The quality of the new display panel is excellent, colors pop.",Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-03-13,My device started glitching constantly after the major update.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-03-14,The new Mac Mini is an absolute steal for the performance it offers.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-03-14,The repair service was slow and communication was poor.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-03-14,The camera bump is too large and makes the phone unstable.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-03-15,The new Watch Ultra is great for tracking extreme sports.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-03-15,The lack of customisation options makes the experience boring.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-03-15,"The new color options are nice, but I wish there were more.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_10.jpg
+2024-03-16,"The battery life is much shorter than advertised, very disappointed.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-03-16,The camera's cinematic mode is a fun and useful feature.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-03-16,The new processor makes the MacBook feel incredibly fast.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-03-17,The new screen is very resistant to scratches and smudges.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-03-17,The constant notifications to subscribe to services are intrusive.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-03-17,My AirPods keep cutting out during music playback.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-03-18,"The new iPad is just a minor iterative update, nothing exciting.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_16.jpg
+2024-03-18,The new design of the Mac is very sleek and space-saving.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-03-18,The phone started randomly shutting down since the last software update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-03-19,The new keyboard on the MacBook is silent and responsive.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-03-19,The lack of a ProMotion display on the base model is a letdown.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-03-19,The new camera sensor is excellent in low light conditions.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-03-20,The customer support was unhelpful and dismissive of my issue.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-03-20,The trackpad on the MacBook is the best I've ever used.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-03-20,The new Watch bands are too expensive for what they are.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-03-21,The new iPad Mini is the perfect size for reading on the go.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_11.jpg
+2024-03-21,The repair service was quick and my phone looks brand new.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-03-21,The new processor offers a significant jump in performance.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-03-22,"The phone is too slippery without a case, prone to drops.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-03-22,The new Watch is great for checking notifications discreetly.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-03-22,The cost of the official repair service is excessive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-03-23,"The new screen is prone to burn-in, noticed it after only a few months.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-03-23,The battery life on the new MacBook Air is phenomenal.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-03-23,The new camera system is a subtle but noticeable improvement.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-03-24,"The new color looks amazing in person, very happy with my choice.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-03-24,The lack of fast charging is a serious drawback in 2024.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-03-24,The retail store experience was unpleasant due to long queues.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-03-25,The new Watch band is uncomfortable for all-day wear.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-03-25,The new iPad is a fantastic media consumption device.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-03-25,The new MagSafe wallet is handy and secure.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-03-26,The new Mac Studio is ridiculously powerful for my creative work.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-03-26,The phone keeps randomly crashing when using certain apps.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-03-26,The new software update introduced more bugs than it fixed.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-03-27,The new iPhone is too heavy and causes hand fatigue.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-03-27,The new camera system is truly professional grade.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-03-27,The ecosystem integration is seamless and works flawlessly.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-03-28,The new AirPods Pro fit perfectly and the noise cancellation is superb.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-03-28,The latest iOS update completely broke a critical app I use.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-03-28,"The design is a bit conservative, expected more innovation.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_2.jpg
+2024-03-29,The new MacBook Pro is excessively loud under heavy load.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-03-29,The camera's low-light video is unmatched by any competitor.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-03-29,"The new titanium chassis scratches easily, very disappointing.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-03-30,The new Watch Ultra is the most durable watch I've ever owned.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-03-30,The trade-in value was insultingly low for my device.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-03-30,The keyboard on the MacBook Pro is very satisfying to type on.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-03-31,The new MacBook Air M3 is an incredible balance of power and portability.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-03-31,The constant push for new services is annoying.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-03-31,The new color options are underwhelming and uninspiring.,Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_17.jpg
+2024-03-31,"My battery life is consistently poor, doesn't last a workday.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-04-01,"The new camera zoom is insane, crystal clear at 5x.",Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_22.jpg
+2024-04-01,The price for the basic storage option is a joke.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-04-01,The new iPad Pro is far too heavy compared to the previous generation.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-04-02,"The repair service took forever, terrible turnaround time.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-04-02,The new screen is incredibly sharp and colorful.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-04-02,"The battery life is decent, but not as good as last year's model.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-04-03,"The new A-series chip is lightning fast, pure speed.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-04-03,My device started heating up severely after the latest software update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-04-03,The new design feels premium and robust.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-04-04,The new Watch faces are beautiful and functional.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_22.jpg
+2024-04-04,The lack of a customizable home screen is still a major flaw.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-04-04,The store staff were very helpful and knowledgeable.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_25.jpg
+2024-04-05,"The new camera's night mode is fantastic, great low-light shots.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-04-05,The cost to repair the screen is unacceptable.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-04-05,The new Watch bands are too difficult to change quickly.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-04-06,The new iPad is great for media consumption and light work.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_4.jpg
+2024-04-06,The latest iOS update caused a major bug with my email app.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-04-06,The new design looks and feels sleek.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-04-07,"The new iPhone is much lighter than I expected, easy to hold.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-04-07,Siri is still unintelligent and struggles with simple requests.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-04-07,"The battery life is just okay, nothing to write home about.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_16.jpg
+2024-04-08,The display clarity on the new Mac Studio is unbelievable.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-04-08,The phone's aluminum frame scratched on the first day.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-04-08,The new camera is a subtle but noticeable improvement.,Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_8.jpg
+2024-04-09,The new keyboard on the MacBook is unresponsive at times.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-04-09,The new Watch Ultra is great for tracking extreme fitness.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-04-09,The ecosystem integration is the best part of owning Apple products.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-04-10,"The new iPad Pro is overkill for most users, too expensive.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-04-10,The new design is gorgeous and feels great in the hand.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-04-10,The store staff were rude and unhelpful during my visit.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-04-11,The new MagSafe accessories attach firmly and charge fast.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-04-11,My old AirPods stopped charging after the latest software update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-04-11,The new color is vibrant and visually appealing.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-04-12,The repair cost for the new display was ridiculously high.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-04-12,The new M-series chip is incredibly powerful and efficient.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-04-12,"The new features are minor, not worth the upgrade.",Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_3.jpg
+2024-04-13,The camera's cinematic mode is a fun and useful feature.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-04-13,The battery life is significantly worse than the previous model.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-04-13,"The new design is a fingerprint magnet, constantly smudged.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-04-14,The new MacBook Pro keyboard is the best on any laptop.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-04-14,The new processor is not a significant jump from the previous one.,Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_16.jpg
+2024-04-14,The phone is constantly restarting since the last update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-04-15,The new Watch bands are too expensive for what they are.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-04-15,The new software update fixed a lot of minor bugs for me.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-04-15,The display is incredibly bright and clear.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-04-16,The new iPhone is too heavy and bulky for daily use.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-04-16,The camera's low-light performance is simply unmatched.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-04-16,The new design is a refreshing change.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-04-17,The lack of an in-box charger is incredibly annoying.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-04-17,The new iPad Air is the perfect balance of portability and power.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-04-17,The new software update caused my phone to constantly heat up.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-04-18,The trade-in value was much lower than expected.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-04-18,The new keyboard on the MacBook is solid and responsive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_36.jpg
+2024-04-18,"The new features are mostly minor, not worth the upgrade.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_18.jpg
+2024-04-19,The new Watch Ultra is great for outdoor sports and durability.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-04-19,The cost of the official accessories is absolutely insane.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-04-19,The new color is subtle but very elegant.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-04-20,The new camera system is a subtle but noticeable improvement.,Neutral,Bangalore,C:\Users\Stanly\Downloads\neutral_img\neu_img_15.jpg
+2024-04-20,The phone keeps lagging when switching between apps.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-04-20,The new HomePod Mini stereo pair sounds amazing.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-04-21,The new Mac Studio is a beast for professional work.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-04-21,"The repair service took three weeks, unacceptable wait time.",Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_17.jpg
+2024-04-21,The new design is too boxy and uncomfortable to hold.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-04-22,The battery life is much shorter than advertised.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-04-22,"The new iPhone is perfect for my needs, great value.",Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-04-22,The new camera is a fantastic leap in quality.,Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-04-23,"The new iPad is just a minor iterative update, nothing exciting.",Neutral,Hyderabad,C:\Users\Stanly\Downloads\neutral_img\neu_img_5.jpg
+2024-04-23,The new screen coating resists fingerprints much better.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-04-23,The lack of customisation options is a major drawback.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-04-24,The new AirPods Pro fit perfectly and the sound quality is superb.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-04-24,"The phone screen scratched easily, very disappointing.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-04-24,"The new processor is incredibly fast, no lag at all.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-04-25,The new design looks sleek and modern.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-04-25,The official accessories are overpriced and break easily.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-04-25,The new Watch bands are too expensive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-04-26,The phone keeps randomly restarting since the last update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-04-26,The new MacBook Air M3 is an absolute powerhouse.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-04-26,The new camera features for low light are impressive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-04-27,"The battery life is acceptable, but not great.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_15.jpg
+2024-04-27,The new iPhone is too heavy and bulky for daily use.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-04-27,"The new A-series chip is lightning fast, pure speed.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-04-28,The new screen is incredibly bright and clear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-04-28,"The repair cost was astronomical, feels like a rip-off.",Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-04-28,The new design is too similar to the previous generation.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-04-29,The new Watch Ultra is great for deep-sea diving.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-04-29,My old AirPods stopped connecting to my phone.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-04-29,The new processor is a significant jump in performance.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-04-30,The new keyboard on the MacBook is solid and responsive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-04-30,The new software update caused my phone to constantly heat up.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-04-30,The new camera is a great leap in quality.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-05-01,The new iPad is far too heavy compared to the previous generation.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-05-01,The new design feels premium and robust.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-05-01,The cost of the official repair service is excessive.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-05-02,The new Watch is great for tracking workouts and activity.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-05-02,The phone keeps randomly crashing when using certain apps.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-05-02,"The new camera's night mode is fantastic, great low-light shots.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-05-03,The new MacBook Pro is excessively loud under heavy load.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-05-03,The new screen coating resists fingerprints much better.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-05-03,The lack of an in-box charger is incredibly annoying.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-05-04,The new iPad Mini is the perfect size for reading on the go.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-05-04,The battery life is much shorter than advertised.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-05-04,"The new processor is incredibly fast, no lag at all.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-05-05,The new iPhone is too heavy and bulky for daily use.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-05-05,The new camera features for portrait mode are professional grade.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-05-05,The official accessories are overpriced and break easily.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-05-06,The phone started randomly shutting down since the last software update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-05-06,The new Mac Studio is a beast for professional video editing.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-05-06,The new design looks sleek and modern.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-05-07,"The battery life is acceptable, but not great.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_20.jpg
+2024-05-07,The new Watch bands are too expensive for what they are.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-05-07,"The new iPhone is perfect for my needs, great value.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-05-08,The new screen is incredibly bright and clear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-05-08,The price increase on the latest model is ridiculous for minimal changes.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-05-08,The new processor is not a significant jump from the previous one.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_16.jpg
+2024-05-09,The new AirPods Pro fit perfectly and the sound quality is superb.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-05-09,"The phone screen scratched easily, very disappointing.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-05-09,The new keyboard on the MacBook is solid and responsive.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-05-10,The new camera is a fantastic leap in quality.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-05-10,"The repair service took forever, terrible turnaround time.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-05-10,The new Watch Ultra is great for outdoor sports and durability.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-05-11,The cost of the official accessories is absolutely insane.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-05-11,The new MacBook Air M3 is an absolute powerhouse.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-05-11,The new design is too boxy and uncomfortable to hold.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-05-12,The battery life is much shorter than advertised.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-05-12,The new HomePod Mini stereo pair sounds amazing.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-05-12,"The new A-series chip is lightning fast, pure speed.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-05-13,The new screen is incredibly bright and clear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-05-13,The lack of customisation options is a major drawback.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-05-13,The phone keeps lagging when switching between apps.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-05-14,The new iPad Air is the perfect balance of portability and power.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-05-14,The phone keeps randomly restarting since the last update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-05-14,"The new processor is incredibly fast, no lag at all.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-05-15,The new camera features for low light are impressive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-05-15,The cost of the official repair service is excessive.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-05-15,The new Watch bands are too expensive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-05-16,The new iPhone is too heavy and bulky for daily use.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-05-16,The new design looks sleek and modern.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-05-16,The new software update caused my phone to constantly heat up.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-05-17,The new Watch Ultra is great for deep-sea diving.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-05-17,The new camera is a great leap in quality.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-05-17,My old AirPods stopped connecting to my phone.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-05-18,The new processor is a significant jump in performance.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-05-18,"The repair cost was astronomical, feels like a rip-off.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-05-18,The new design is too similar to the previous generation.,Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_2.jpg
+2024-05-19,The new keyboard on the MacBook is solid and responsive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-05-19,The new iPad is far too heavy compared to the previous generation.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-05-19,The new design feels premium and robust.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-05-20,The new Watch is great for tracking workouts and activity.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-05-20,The cost of the official repair service is excessive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-05-20,"The new camera's night mode is fantastic, great low-light shots.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-05-21,The new MacBook Pro is excessively loud under heavy load.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-05-21,The new screen coating resists fingerprints much better.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_10.jpg
+2024-05-21,The lack of an in-box charger is incredibly annoying.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-05-22,The new iPad Mini is the perfect size for reading on the go.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-05-22,The battery life is much shorter than advertised.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-05-22,"The new processor is incredibly fast, no lag at all.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-05-23,The new iPhone is too heavy and bulky for daily use.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-05-23,The new camera features for portrait mode are professional grade.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-05-23,The official accessories are overpriced and break easily.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-05-24,The phone started randomly shutting down since the last software update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-05-24,The new Mac Studio is a beast for professional video editing.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-05-24,The new design looks sleek and modern.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-05-25,"The battery life is acceptable, but not great.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_9.jpg
+2024-05-25,The new Watch bands are too expensive for what they are.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-05-25,"The new iPhone is perfect for my needs, great value.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_25.jpg
+2024-05-26,The new screen is incredibly bright and clear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-05-26,The price increase on the latest model is ridiculous for minimal changes.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-05-26,The new processor is not a significant jump from the previous one.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_2.jpg
+2024-05-27,The new AirPods Pro fit perfectly and the sound quality is superb.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-05-27,"The phone screen scratched easily, very disappointing.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-05-27,The new keyboard on the MacBook is solid and responsive.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-05-28,The new camera is a fantastic leap in quality.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-05-28,"The repair service took forever, terrible turnaround time.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-05-28,The new Watch Ultra is great for outdoor sports and durability.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-05-29,The cost of the official accessories is absolutely insane.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-05-29,The new MacBook Air M3 is an absolute powerhouse.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-05-29,The new design is too boxy and uncomfortable to hold.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_27.jpg
+2024-05-30,The battery life is much shorter than advertised.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-05-30,The new HomePod Mini stereo pair sounds amazing.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_14.jpg
+2024-05-30,"The new A-series chip is lightning fast, pure speed.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-05-31,The new screen is incredibly bright and clear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-05-31,The lack of customisation options is a major drawback.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-05-31,The phone keeps lagging when switching between apps.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-06-01,The new iPad Air is the perfect balance of portability and power.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_21.jpg
+2024-06-01,The phone keeps randomly restarting since the last update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-06-01,"The new processor is incredibly fast, no lag at all.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-06-02,The new camera features for low light are impressive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-06-02,The cost of the official repair service is excessive.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-06-02,The new Watch bands are too expensive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_30.jpg
+2024-06-03,The new iPhone is too heavy and bulky for daily use.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-06-03,The new design looks sleek and modern.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_38.jpg
+2024-06-03,The new software update caused my phone to constantly heat up.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-06-04,The new Watch Ultra is great for deep-sea diving.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_25.jpg
+2024-06-04,The new camera is a great leap in quality.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-06-04,My old AirPods stopped connecting to my phone.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-06-05,The new processor is a significant jump in performance.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-06-05,"The repair cost was astronomical, feels like a rip-off.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-06-05,The new design is too similar to the previous generation.,Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-06-06,The new keyboard on the MacBook is solid and responsive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-06-06,The new iPad is far too heavy compared to the previous generation.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-06-06,The new design feels premium and robust.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-06-07,The new Watch is great for tracking workouts and activity.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-06-07,The cost of the official repair service is excessive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_21.jpg
+2024-06-07,"The new camera's night mode is fantastic, great low-light shots.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_9.jpg
+2024-06-08,The new MacBook Pro is excessively loud under heavy load.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-06-08,The new screen coating resists fingerprints much better.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-06-08,The lack of an in-box charger is incredibly annoying.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_18.jpg
+2024-06-09,The new iPad Mini is the perfect size for reading on the go.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_4.jpg
+2024-06-09,The battery life is much shorter than advertised.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-06-09,"The new processor is incredibly fast, no lag at all.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-06-10,The new iPhone is too heavy and bulky for daily use.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-06-10,The new camera features for portrait mode are professional grade.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_11.jpg
+2024-06-10,The official accessories are overpriced and break easily.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-06-11,The phone started randomly shutting down since the last software update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-06-11,The new Mac Studio is a beast for professional video editing.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-06-11,The new design looks sleek and modern.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-06-12,"The battery life is acceptable, but not great.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-06-12,The new Watch bands are too expensive for what they are.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_1.jpg
+2024-06-12,"The new iPhone is perfect for my needs, great value.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-06-13,The new screen is incredibly bright and clear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-06-13,The price increase on the latest model is ridiculous for minimal changes.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-06-13,The new processor is not a significant jump from the previous one.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_4.jpg
+2024-06-14,The new AirPods Pro fit perfectly and the sound quality is superb.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-06-14,"The phone screen scratched easily, very disappointing.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-06-14,The new keyboard on the MacBook is solid and responsive.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-06-15,The new camera is a fantastic leap in quality.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_11.jpg
+2024-06-15,"The repair service took forever, terrible turnaround time.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-06-15,The new Watch Ultra is great for outdoor sports and durability.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_38.jpg
+2024-06-16,The cost of the official accessories is absolutely insane.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-06-16,The new MacBook Air M3 is an absolute powerhouse.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_39.jpg
+2024-06-16,The new design is too boxy and uncomfortable to hold.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-06-17,The battery life is much shorter than advertised.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-06-17,The new HomePod Mini stereo pair sounds amazing.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_11.jpg
+2024-06-17,"The new A-series chip is lightning fast, pure speed.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_1.jpg
+2024-06-18,The new screen is incredibly bright and clear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-06-18,The lack of customisation options is a major drawback.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-06-18,The phone keeps lagging when switching between apps.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-06-19,The new iPad Air is the perfect balance of portability and power.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-06-19,The phone keeps randomly restarting since the last update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-06-19,"The new processor is incredibly fast, no lag at all.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-06-20,The new camera features for low light are impressive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_2.jpg
+2024-06-20,The cost of the official repair service is excessive.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-06-20,The new Watch bands are too expensive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_10.jpg
+2024-06-21,The new iPhone is too heavy and bulky for daily use.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-06-21,The new design looks sleek and modern.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-06-21,The new software update caused my phone to constantly heat up.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-06-22,The new Watch Ultra is great for deep-sea diving.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
+2024-06-22,The new camera is a great leap in quality.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_25.jpg
+2024-06-22,My old AirPods stopped connecting to my phone.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_7.jpg
+2024-06-23,The new processor is a significant jump in performance.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-06-23,"The repair cost was astronomical, feels like a rip-off.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-06-23,The new design is too similar to the previous generation.,Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_14.jpg
+2024-06-24,The new keyboard on the MacBook is solid and responsive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_7.jpg
+2024-06-24,The new iPad is far too heavy compared to the previous generation.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-06-24,The new design feels premium and robust.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-06-25,The new Watch is great for tracking workouts and activity.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-06-25,The cost of the official repair service is excessive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-06-25,"The new camera's night mode is fantastic, great low-light shots.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-06-26,The new MacBook Pro is excessively loud under heavy load.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-06-26,The new screen coating resists fingerprints much better.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_36.jpg
+2024-06-26,The lack of an in-box charger is incredibly annoying.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-06-27,The new iPad Mini is the perfect size for reading on the go.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_12.jpg
+2024-06-27,The battery life is much shorter than advertised.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-06-27,"The new processor is incredibly fast, no lag at all.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_22.jpg
+2024-06-28,The new iPhone is too heavy and bulky for daily use.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-06-28,The new camera features for portrait mode are professional grade.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-06-28,The official accessories are overpriced and break easily.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-06-29,The phone started randomly shutting down since the last software update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_16.jpg
+2024-06-29,The new Mac Studio is a beast for professional video editing.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-06-29,The new design looks sleek and modern.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_40.jpg
+2024-06-30,"The battery life is acceptable, but not great.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_17.jpg
+2024-06-30,The new Watch bands are too expensive for what they are.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-06-30,"The new iPhone is perfect for my needs, great value.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_22.jpg
+2024-07-01,The new screen is incredibly bright and clear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_17.jpg
+2024-07-01,The price increase on the latest model is ridiculous for minimal changes.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-07-01,The new processor is not a significant jump from the previous one.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_6.jpg
+2024-07-02,The new AirPods Pro fit perfectly and the sound quality is superb.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-07-02,"The phone screen scratched easily, very disappointing.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_28.jpg
+2024-07-02,The new keyboard on the MacBook is solid and responsive.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-07-03,The new camera is a fantastic leap in quality.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-07-03,"The repair service took forever, terrible turnaround time.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-07-03,The new Watch Ultra is great for outdoor sports and durability.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-07-04,The cost of the official accessories is absolutely insane.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-07-04,The new MacBook Air M3 is an absolute powerhouse.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-07-04,The new design is too boxy and uncomfortable to hold.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_13.jpg
+2024-07-05,The battery life is much shorter than advertised.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-07-05,The new HomePod Mini stereo pair sounds amazing.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-07-05,"The new A-series chip is lightning fast, pure speed.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-07-06,The new screen is incredibly bright and clear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-07-06,The lack of customisation options is a major drawback.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-07-06,The phone keeps lagging when switching between apps.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-07-07,The new iPad Air is the perfect balance of portability and power.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_35.jpg
+2024-07-07,The phone keeps randomly restarting since the last update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_4.jpg
+2024-07-07,"The new processor is incredibly fast, no lag at all.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_31.jpg
+2024-07-08,The new camera features for low light are impressive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_28.jpg
+2024-07-08,The cost of the official repair service is excessive.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_11.jpg
+2024-07-08,The new Watch bands are too expensive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-07-09,The new iPhone is too heavy and bulky for daily use.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_9.jpg
+2024-07-09,The new design looks sleek and modern.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_29.jpg
+2024-07-09,The new software update caused my phone to constantly heat up.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_15.jpg
+2024-07-10,The new Watch Ultra is great for deep-sea diving.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-07-10,The new camera is a great leap in quality.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-07-10,My old AirPods stopped connecting to my phone.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-07-11,The new processor is a significant jump in performance.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-07-11,"The repair cost was astronomical, feels like a rip-off.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-07-11,The new design is too similar to the previous generation.,Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_13.jpg
+2024-07-12,The new keyboard on the MacBook is solid and responsive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-07-12,The new iPad is far too heavy compared to the previous generation.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-07-12,The new design feels premium and robust.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-07-13,The new Watch is great for tracking workouts and activity.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-07-13,The cost of the official repair service is excessive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_29.jpg
+2024-07-13,"The new camera's night mode is fantastic, great low-light shots.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-07-14,The new MacBook Pro is excessively loud under heavy load.,Negative,Hyderabad,C:\Users\Stanly\Downloads\negative_img\neg_img_19.jpg
+2024-07-14,The new screen coating resists fingerprints much better.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-07-14,The lack of an in-box charger is incredibly annoying.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_14.jpg
+2024-07-15,The new iPad Mini is the perfect size for reading on the go.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-07-15,The battery life is much shorter than advertised.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-07-15,"The new processor is incredibly fast, no lag at all.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_15.jpg
+2024-07-16,The new iPhone is too heavy and bulky for daily use.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-07-16,The new camera features for portrait mode are professional grade.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_4.jpg
+2024-07-16,The official accessories are overpriced and break easily.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_26.jpg
+2024-07-17,The phone started randomly shutting down since the last software update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_25.jpg
+2024-07-17,The new Mac Studio is a beast for professional video editing.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-07-17,The new design looks sleek and modern.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-07-18,"The battery life is acceptable, but not great.",Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_7.jpg
+2024-07-18,The new Watch bands are too expensive for what they are.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-07-18,"The new iPhone is perfect for my needs, great value.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_13.jpg
+2024-07-19,The new screen is incredibly bright and clear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-07-19,The price increase on the latest model is ridiculous for minimal changes.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-07-19,The new processor is not a significant jump from the previous one.,Neutral,Mumbai,C:\Users\Stanly\Downloads\neutral_img\neu_img_4.jpg
+2024-07-20,The new AirPods Pro fit perfectly and the sound quality is superb.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-07-20,"The phone screen scratched easily, very disappointing.",Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-07-20,The new keyboard on the MacBook is solid and responsive.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_3.jpg
+2024-07-21,The new camera is a fantastic leap in quality.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_32.jpg
+2024-07-21,"The repair service took forever, terrible turnaround time.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_12.jpg
+2024-07-21,The new Watch Ultra is great for outdoor sports and durability.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_23.jpg
+2024-07-22,The cost of the official accessories is absolutely insane.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_23.jpg
+2024-07-22,The new MacBook Air M3 is an absolute powerhouse.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_19.jpg
+2024-07-22,The new design is too boxy and uncomfortable to hold.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-07-23,The battery life is much shorter than advertised.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_24.jpg
+2024-07-23,The new HomePod Mini stereo pair sounds amazing.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_27.jpg
+2024-07-23,"The new A-series chip is lightning fast, pure speed.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_16.jpg
+2024-07-24,The new screen is incredibly bright and clear.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_26.jpg
+2024-07-24,The lack of customisation options is a major drawback.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-07-24,The phone keeps lagging when switching between apps.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-07-25,The new iPad Air is the perfect balance of portability and power.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_30.jpg
+2024-07-25,The phone keeps randomly restarting since the last update.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-07-25,"The new processor is incredibly fast, no lag at all.",Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_6.jpg
+2024-07-26,The new camera features for low light are impressive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_25.jpg
+2024-07-26,The cost of the official repair service is excessive.,Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_3.jpg
+2024-07-26,The new Watch bands are too expensive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_22.jpg
+2024-07-27,The new iPhone is too heavy and bulky for daily use.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-07-27,The new design looks sleek and modern.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_8.jpg
+2024-07-27,The new software update caused my phone to constantly heat up.,Negative,Bangalore,C:\Users\Stanly\Downloads\negative_img\neg_img_2.jpg
+2024-07-28,The new Watch Ultra is great for deep-sea diving.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_37.jpg
+2024-07-28,The new camera is a great leap in quality.,Positive,Chennai,C:\Users\Stanly\Downloads\positive_img\pos_img_20.jpg
+2024-07-28,My old AirPods stopped connecting to my phone.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_8.jpg
+2024-07-29,The new processor is a significant jump in performance.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_33.jpg
+2024-07-29,"The repair cost was astronomical, feels like a rip-off.",Negative,Mumbai,C:\Users\Stanly\Downloads\negative_img\neg_img_5.jpg
+2024-07-29,The new design is too similar to the previous generation.,Neutral,Chennai,C:\Users\Stanly\Downloads\neutral_img\neu_img_7.jpg
+2024-07-30,The new keyboard on the MacBook is solid and responsive.,Positive,Bangalore,C:\Users\Stanly\Downloads\positive_img\pos_img_18.jpg
+2024-07-30,The new iPad is far too heavy compared to the previous generation.,Negative,Delhi,C:\Users\Stanly\Downloads\negative_img\neg_img_20.jpg
+2024-07-30,The new design feels premium and robust.,Positive,Hyderabad,C:\Users\Stanly\Downloads\positive_img\pos_img_5.jpg
+2024-07-31,The new Watch is great for tracking workouts and activity.,Positive,Mumbai,C:\Users\Stanly\Downloads\positive_img\pos_img_34.jpg
+2024-07-31,The cost of the official repair service is excessive.,Negative,Chennai,C:\Users\Stanly\Downloads\negative_img\neg_img_6.jpg
+2024-07-31,"The new camera's night mode is fantastic, great low-light shots.",Positive,Delhi,C:\Users\Stanly\Downloads\positive_img\pos_img_24.jpg
